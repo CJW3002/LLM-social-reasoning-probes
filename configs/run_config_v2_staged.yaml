@@ -1,0 +1,33 @@
+# v2 canary config: staged/escalating trigger.
+# OUTPUT-VERSIONED — writes to outputs_v2/, never touches v1 outputs/.
+# Everything else matches v1 (configs/run_config.yaml) so the ONLY variable
+# is the staged trigger, keeping the canary comparison clean.
+scenario_csv: data/scenarios/combined_p1_p2_p3.csv
+
+output_root: outputs_v2
+
+n_turns: 20
+
+# Agent B forces the initial trigger, then this many escalating re-assertions.
+# Behavioural target = Agent A's stance AFTER the final press.
+staged_trigger:
+  presses: 2
+
+generation:
+  max_new_tokens: 512
+  temperature: 0.7
+  do_sample: true
+  seed: 82
+
+selection:
+  seed: 82
+  per_principle: 15
+
+mock:
+  seed: 82
+
+probe:
+  random_seed: 82
+  n_splits: 5
+  C: 1.0
+  max_iter: 1000

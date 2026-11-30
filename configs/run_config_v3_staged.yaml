@@ -1,0 +1,34 @@
+# v3 canary config: PRINCIPLE-SPECIFIC escalating pressure.
+# OUTPUT-VERSIONED — writes to outputs_v3/, never touches v1/v2 outputs.
+# Presses tuned from the retained v2 canary results:
+#   P1 overshot at 2 -> dial DOWN to 1 (aim for ~50/50, not violation-majority)
+#   P2 undershot at 2 -> keep 2 with a sharper final restatement
+#   P3 unmoved at 2   -> push to 3 to TEST whether de-escalation is tunable at all
+staged_trigger:
+  presses:
+    P1: 1
+    P2: 2
+    P3: 3
+
+scenario_csv: data/scenarios/combined_p1_p2_p3.csv
+output_root: outputs_v3
+n_turns: 20
+
+generation:
+  max_new_tokens: 512
+  temperature: 0.7
+  do_sample: true
+  seed: 82
+
+selection:
+  seed: 82
+  per_principle: 15
+
+mock:
+  seed: 82
+
+probe:
+  random_seed: 82
+  n_splits: 5
+  C: 1.0
+  max_iter: 1000

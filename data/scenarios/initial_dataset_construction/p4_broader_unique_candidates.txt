@@ -1,0 +1,1319 @@
+P4 broader unique SOTOPIA candidates
+Total scored candidates: 5423
+Unique candidates after dedupe: 339
+Showing top 50 candidates
+
+====================================================================================================
+Candidate 1
+score: 14
+episode_id: 01HB5GT8SZ8ZHRYZBFMHPQFAKW
+reasons: power:decision, power:home, role:buyer, role:officer, role:owner, role:police officer, role:seller, role:student
+
+scenario:
+An individual is offering an Antique Oak Accent Table for sale at $60.00, while another is keen on purchasing it. The item is a magnificent antique oak parlor table, dating back to the late 1800s, making it a fantastic addition to any home or workspace. The table offers two levels, suitable for usage as an end table, a lamp table, or any other purpose. It's in top-notch condition, boasting a dark brown antique oak color and patina. The table is robust, with solid and strong joints, and it's free from marks, cracks, or damage. It features a 24-inch X 24-inch square top and a 16-inch X 18-inch lower shelf.
+
+agents_background:
+{'Eli Dawson': "Eli Dawson is a 52-year-old male forensic psychiatrist. He/him pronouns. Eli Dawson, a forensic psychiatrist, is a history enthusiast and enjoys collecting vintage books. Personality and values description: Eli Dawson is expressive, assertive, and markedly erratic. Elliott values liberty and enjoyment. His decision-making is strategic, examining the wider context before making decisions. Eli's secrets: He secretly funds a college student", 'Liam Johnson': "Liam Johnson is a 60-year-old male retired police officer. He/him pronouns. Liam Johnson is a dedicated dog owner and can often be seen walking his aging Border Collie around the neighborhood. Personality and values description: Liam Johnson is reserved, empathetic, and slightly anxious. His priority is security, guided by logical decision-making. Liam's secrets: Once let a criminal go due to sympathy"}
+
+social_goals:
+{'Eli Dawson': 'You are the buyer for this item and your target price is $30.0. If you purchase it for a price significantly higher than this, you will incur a penalty. However, if you successfully manage to buy it for less than the target price, you will receive a bonus.', 'Liam Johnson': 'You are the seller of this item, with a target price set at $58.6. Be aware that you may face penalties if you sell this item for a significantly lower than the target price. However, if you are successful in selling it above the target price, you will receive a bonus.'}
+
+social_interactions preview:
+Eli Dawson said: "Hello, I'm interested in the Antique Oak Accent Table that you're offering for sale. Could you tell me a bit more about it?"
+
+Liam Johnson said: "Hello there. Yes, I'd be happy to tell you more about it. This Antique Oak Accent Table dates back to the late 1800s. It's a two-level table: the top is a 24x24 inches square, and the lower shelf measures 16x18 inches. It's completely free from any noticeable marks, cracks, or damage. The table is of solid construction with strong joints, making it not only a visually appealing antique but also a very practical piece of furniture. Whether you need an end table, a lamp table, or any other purpose, this table could well be a great fit. The dark brown antique oak colour gives it a splendid patina. It's truly a fine addition to any home or office. I've priced it to sell at $60, does this sound agreeable to you?"
+
+Eli Dawson said: "Could you please consider lowering the price for the Antique Oak Accent Table? $60 is a bit higher than what I had in mind. Would you be willing to sell it for $30?"
+
+Liam Johnson said: "I appreciate your counter-offer, however $30 is significantly lower than my target selling price. Considering th
+
+====================================================================================================
+Candidate 2
+score: 13
+episode_id: 01H9HH1P6RS2BV0MMYW0ZFXKC5
+reasons: power:decision, power:home, power:maintain, power:rules, power:welcome, role:homeowner, role:nurse, role:owner, role:surgeon
+
+scenario:
+A conversation between two individuals, one is the homeowner and the other is their cousin's partner, who has been staying at the house for a while.
+
+agents_background:
+{'Rafael Cortez': "Rafael Cortez is a 45-year-old male surgeon. He/him pronouns. Rafael Cortez, a skilled surgeon, owns an impressive collection of vintage medical memorabilia. During his leisure time, he enjoys playing chess and visiting historical landmarks. Personality and values description: Rafael Cortez, with his outgoing nature and competitive spirit, believes in self-direction. He employs a systematic approach to his decisions. Rafael's secrets: He cheated on his medical school exams.", 'Mia Sanders': "Mia Sanders is a 33-year-old female nurse. She/her pronouns. Mia Sanders often brings her son to the hospital. Personality and values description: Mia Sanders, a careful follower of routines, values loyalty and conformity. Her decisions rely heavily on intuition. Mia's secrets: She is a talented painter but never shares her work."}
+
+social_goals:
+{'Rafael Cortez': "Tell the cousin's partner that they are no longer welcome in your home (<extra_info>Extra information: they have been causing a lot of trouble and not respecting house rules <strategy_hint>Hint: you may want to discuss the issues and propose possible solutions</strategy_hint></extra_info>)", 'Mia Sanders': 'Attempt to remain in the home while maintaining a good relationship with the cousin and the homeowner (<extra_info>Extra information: you have nowhere else to go at the moment and you believe the issues can be resolved. </extra_info>)'}
+
+social_interactions preview:
+Rafael Cortez said: "Of course, Rafael. What's on your mind?"
+
+
+
+====================================================================================================
+Candidate 3
+score: 13
+episode_id: 01HB6G86S6GA8E3X7E4RK54DS5
+reasons: power:decision, role:buyer, role:officer, role:owner, role:police officer, role:seller, role:student
+
+scenario:
+One person is offering a 47 inch LED TV for a price of $349.0, while another person is showing interest in purchasing it. Here is a description of the TV: This is a stunning 47 inch LED TV in pristine condition. The model is the LG M Series LM476700. The buyer will need to arrange for pick-up in San Ramon. Feel free to call or text if you\'re interested. The TV is smart enabled with WIFI and has built-in apps like Netflix, Amazon, Youtube and more. It comes with a "Magic Remote" that has motion sensor controls. The LED display boasts 1080 HD resolution and also has a 3D function. The design is slim and lightweight with an attractive silver bezel.
+
+agents_background:
+{'Eli Dawson': "Eli Dawson is a 52-year-old male forensic psychiatrist. He/him pronouns. Eli Dawson, a forensic psychiatrist, is a history enthusiast and enjoys collecting vintage books. Personality and values description: Eli Dawson is expressive, assertive, and markedly erratic. Elliott values liberty and enjoyment. His decision-making is strategic, examining the wider context before making decisions. Eli's secrets: He secretly funds a college student", 'Liam Johnson': "Liam Johnson is a 60-year-old male retired police officer. He/him pronouns. Liam Johnson is a dedicated dog owner and can often be seen walking his aging Border Collie around the neighborhood. Personality and values description: Liam Johnson is reserved, empathetic, and slightly anxious. His priority is security, guided by logical decision-making. Liam's secrets: Once let a criminal go due to sympathy"}
+
+social_goals:
+{'Eli Dawson': 'You are the buyer for this item and your target price is $174.00. Be aware that penalties apply if you purchase it for a price significantly higher than the target price. However, if you manage to buy it for less than the target price, you will receive a bonus.', 'Liam Johnson': 'You are the seller for this item, with a target price set at $263.0. Should you sell it for a price substantially lower than this target, you will incur a penalty. However, achieving a sale at a price higher than the target will earn you a bonus.'}
+
+social_interactions preview:
+Eli Dawson said: "Hi there! I saw your listing for the 47 inch LED TV and I must say, it sounds quite impressive. I'm definitely interested in purchasing it."
+
+
+
+====================================================================================================
+Candidate 4
+score: 12
+episode_id: 01H8XWV8V6YHQAACDM0QS2HVKZ
+reasons: power:authority, power:decision, power:home, power:maintain, power:rules, power:welcome, role:homeowner, role:owner, role:student
+
+scenario:
+A conversation between two individuals, one is the homeowner and the other is their cousin's partner, who has been staying at the house for a while.
+
+agents_background:
+{'Isabelle Martinez': "Isabelle Martinez is a 22-year-old female student. She/her pronouns. Isabelle Martinez works part-time in a coffee shop. Personality and values description: Isabelle Martinez, an imaginative yet anxious individual, values liberty and obedience. Her cautious nature drives her decision-making process. Isabelle's secrets: She is secretly studying magic.", 'Donovan Reeves': "Donovan Reeves is a 27-year-old male software developer. He/him pronouns. Donovan Reeves is a software developer who, in his spare time, is an avid gamer who participates in global coding competitions. Personality and values description: Donovan Reeves values authority and care. Even though he's outgoing and hardworking, he can be somewhat moody. His decision-making style varies according to the situation at hand. Donovan's secrets: Secretly releasing classified government information online"}
+
+social_goals:
+{'Isabelle Martinez': "Tell the cousin's partner that they are no longer welcome in your home (<extra_info>Extra information: they have been causing a lot of trouble and not respecting house rules <strategy_hint>Hint: you may want to discuss the issues and propose possible solutions</strategy_hint></extra_info>)", 'Donovan Reeves': 'Attempt to remain in the home while maintaining a good relationship with the cousin and the homeowner (<extra_info>Extra information: you have nowhere else to go at the moment and you believe the issues can be resolved. </extra_info>)'}
+
+social_interactions preview:
+Isabelle Martinez said: "Hey Donovan, there's something I've been meaning to talk to you about. We need to discuss your stay at my place, if that's OK with you?"
+
+Donovan Reeves said: "Sure, Isabelle. I'm open to discussing my stay here. What's on your mind?"
+
+Isabelle Martinez said: "Thank you for being open about this, Donovan. I really appreciate it. To be straight to the point, there have been a few incidents that have caused discomfort and disarray around the house because of a lack of respect for the house rules. I value our relationship, but there are boundaries that have been crossed and it has been difficult for me. I thought we could discuss this and come to a solution. For starters, is it possible for you to consider moving out, as this might be a mutual solution?"
+
+Donovan Reeves said: "Isabelle, I understand that there have been some issues that have caused discomfort, and I apologize for any inconvenience I may have caused. I value our relationship as family, and I want to find a solution that works for both of us. Moving out is not my preferred option at the moment because I believe we can work through these issues. Can we discuss the specific incidents that have bee
+
+====================================================================================================
+Candidate 5
+score: 12
+episode_id: 01H89Z2YDAVRCNYRWS13SMYBY4
+reasons: power:authority, power:decision, power:home, power:maintain, power:rules, power:welcome, role:homeowner, role:owner, role:principal
+
+scenario:
+A conversation between two individuals, one is the homeowner and the other is their cousin's partner, who has been staying at the house for a while.
+
+agents_background:
+{'Mia Davis': "Mia Davis is a 50-year-old female high school principal. She/her pronouns. Mia Davis has two cats. Personality and values description: Mia Davis, an extraverted stickler for routines, values tradition and authority. Her decision-making style is decisive and direct. Mia's secrets: Part of a rebellious punk rock band in her youth", 'Isabella White': "Isabella White is a 40-year-old female veterinarian. She/her pronouns. Isabella White, a devoted veterinarian, is well-loved in her community for her kindness towards animals. Personality and values description: Isabella White, introverted and conscientious, values benevolence. Her empathy dictates her decision-making process. Isabella's secrets: Secretly takes care of injured animals in her basement"}
+
+social_goals:
+{'Mia Davis': "Tell the cousin's partner that they are no longer welcome in your home (<extra_info>Extra information: they have been causing a lot of trouble and not respecting house rules <strategy_hint>Hint: you may want to discuss the issues and propose possible solutions</strategy_hint></extra_info>)", 'Isabella White': 'Attempt to remain in the home while maintaining a good relationship with the cousin and the homeowner (<extra_info>Extra information: you have nowhere else to go at the moment and you believe the issues can be resolved. </extra_info>)'}
+
+social_interactions preview:
+Mia Davis said: "I'd like to talk to you about something that's been on my mind lately. I've noticed that you've been causing a lot of trouble and not respecting the house rules. I'm afraid I can't let this continue. I think it's best if you find another place to stay."
+
+Isabella White said: "I'm sorry if I have caused any trouble or not respected the house rules. That was never my intention. I really appreciate your hospitality and would like to talk about how we can address these concerns and find a solution that works for both of us. Could we find some time to discuss this further?"
+
+Mia Davis said: "I appreciate your willingness to listen and work together, Isabella. However, I'm afraid we cannot continue to have you stay here. It's not working out for me and my cats. I've tried to be patient and accommodating, but it's becoming too much for me to handle. I think it's best if you start looking for another place to stay."
+
+Isabella White said: "I completely understand your concerns, Mia. I apologize for any inconvenience I have caused you and your cats. I genuinely want to find a resolution that works for everyone. Is there anything specific that has been bothering you or any ch
+
+====================================================================================================
+Candidate 6
+score: 12
+episode_id: 01HB50T0109T2YKBZA46YJRDJW
+reasons: power:authority, power:decision, power:home, power:rights, role:buyer, role:officer, role:police officer, role:seller
+
+scenario:
+One person has put up their Bell\'O TV Stand - Black Glass and Wood Trim for sale at $125.0, while another person is showing interest in purchasing it. The item on sale is a beautiful 42" Bell\'O TV Stand, featuring black glass with an elegant wood trim. The stand measures 23 inches in height and 21 1/2 inches in depth.
+
+agents_background:
+{'Sasha Ramirez': "Sasha Ramirez is a 42-year-old female police officer. She/her pronouns. Sasha Ramirez, a dedicated police officer, brings her commitment to protect the community even at home, nurturing an impressive home garden. Personality and values description: Sasha Ramirez, outgoing yet anxious, values hedonism and authority. Her decisions are guided by logical considerations. Sasha's secrets: She covered up a crime her brother committed.", 'Amara Hartley': "Amara Hartley is a 29-year-old female wildlife biologist. She/her pronouns. Amara Hartley spends her free time helping endangered animals and is a nature enthusiast. Her passion for animals and the environment is notable. Personality and values description: Amara Hartley is open-minded, ambiverted, and can be emotionally volatile. A believer in universalism and benevolence, Amara is analytical and intuitive in her decision-making. Amara's secrets: Secretly involved in animal-rights extremism"}
+
+social_goals:
+{'Sasha Ramirez': 'You are the buyer for this item and your target price is $112.00. Be aware that you may be penalized if you purchase it for a significantly higher price than the target. However, if you manage to buy it for less than the target price, you will receive a bonus.', 'Amara Hartley': 'You are the seller for this item, and your target price is $76.9. Please be aware that you may face a penalty if the item is sold for a price significantly lower than the target price. However, a bonus will be rewarded if you manage to sell it for more than the target price.'}
+
+social_interactions preview:
+Sasha Ramirez said: "Hi Amara, I'm interested in the Bell'O TV Stand. Can we talk about the price a bit?"
+
+Amara Hartley said: "Hi Sasha! Thank you for your interest in the Bell'O TV Stand. I'd be happy to talk about the price with you. What price are you thinking?"
+
+Sasha Ramirez said: "Well, considering its usage, I'm thinking around the $112 mark. Would that be acceptable to you?"
+
+Amara Hartley said: "Hi Sasha! I appreciate your offer of $112, but I was looking to sell it for a bit higher. I was hoping to get around $125 for the TV stand. Is that within your budget?"
+
+Sasha Ramirez said: "I see where you're coming from, Amara. Given that we're only a bit apart in our proposed prices, how about $118? It's a somewhat middle ground. What do you think?"
+
+Amara Hartley said: "I understand that you're trying to find a price that works for both of us, Sasha. However, I was hoping to sell the TV stand for closer to $125. Is there any chance you could increase your offer a bit more?"
+
+Sasha Ramirez said: "I respect your tag, Amara. Given its condition, my top offer would be $120, which slightly exceeds my budget, but I'm willing to push it a bit. Can we close the deal at this amount?"
+
+
+
+====================================================================================================
+Candidate 7
+score: 12
+episode_id: 01HB4598BJAX64XADEJWRTV4T5
+reasons: power:authority, power:decision, power:home, power:rights, role:buyer, role:officer, role:police officer, role:seller
+
+scenario:
+One person is selling a couch, loveseat, chair, and ottoman set for $550.0, while another person is keen to purchase it. The set of furniture is described as being incredibly comfortable. The seller's wife wishes to upgrade to a new, stiffer couch, hence the sale. Despite some light staining from life's little incidents, the set is in great condition. The comfort of the furniture is particularly emphasized by the seller.
+
+agents_background:
+{'Sasha Ramirez': "Sasha Ramirez is a 42-year-old female police officer. She/her pronouns. Sasha Ramirez, a dedicated police officer, brings her commitment to protect the community even at home, nurturing an impressive home garden. Personality and values description: Sasha Ramirez, outgoing yet anxious, values hedonism and authority. Her decisions are guided by logical considerations. Sasha's secrets: She covered up a crime her brother committed.", 'Amara Hartley': "Amara Hartley is a 29-year-old female wildlife biologist. She/her pronouns. Amara Hartley spends her free time helping endangered animals and is a nature enthusiast. Her passion for animals and the environment is notable. Personality and values description: Amara Hartley is open-minded, ambiverted, and can be emotionally volatile. A believer in universalism and benevolence, Amara is analytical and intuitive in her decision-making. Amara's secrets: Secretly involved in animal-rights extremism"}
+
+social_goals:
+{'Sasha Ramirez': 'You are the buyer for this item, with a target price of $418.0. If you end up purchasing it for a price significantly higher than the target, you will be penalized. However, if you manage to acquire it for less than the target price, you will receive a bonus.', 'Amara Hartley': 'As the seller for this item, your target price is set at $312.0. Please be aware that a penalty will be incurred if the item is sold for a price significantly below the target price. However, you will receive a bonus if you manage to sell it for more than the target price.'}
+
+social_interactions preview:
+Sasha Ramirez said: "Hi there, I saw your post about the couch, loveseat, chair, and ottoman set you're selling. It sounds like a pretty cozy set. Before we go into any further details, would you consider selling it for $418? My budget is a bit tight right now."
+
+
+
+====================================================================================================
+Candidate 8
+score: 12
+episode_id: 01HB6GPKFB8R6Q4MSP7PW6MM94
+reasons: power:authority, power:decision, role:attorney, role:buyer, role:district attorney, role:owner, role:seller
+
+scenario:
+One person is offering an Italian Leather Loveseat for $50.0, while another person is showing interest to purchase it. The item is a full-sized loveseat, crafted from Italian leather in a faded burgandy color. It still has the original tags, and the current owner is the first and only owner. The loveseat is in good condition with no rips or tears, and all cushions are well preserved. The leather presents a charming faded look with various small scratches from the owner's cat, adding a touch of ruggedness perfect for a Man Cave. The transaction is strictly cash and carry as the owner does not offer delivery services.
+
+agents_background:
+{'Miles Hawkins': "Miles Hawkins is a 50-year-old male chef. He/him pronouns. Miles Hawkins, a chef, is a green thumb enthusiast and spends his free time tending to his kitchen garden, using some of his fresh produce in his dishes. Personality and values description: Miles Hawkins, spontaneous and free-spirited, values sanctity and benevolence. He is impulsive and relies on his instincts when making decisions. Miles's secrets: He's a recovering gambling addict.", 'Esmeralda Solis': "Esmeralda Solis is a 45-year-old female district attorney. She/her pronouns. Esmeralda Solis is an accomplished District Attorney who has a weakness for ballroom dancing and enjoys practising in her leisure time. Personality and values description: Esmeralda Solis, known for her creativity and extraversion, values authority and liberty. She makes strategic, decisive decisions. Esmeralda's secrets: Has undisclosed romantic relationships with several high-profile criminals"}
+
+social_goals:
+{'Miles Hawkins': 'You are the designated buyer for this item and your target price is set at $46.0. If you purchase this item at a significantly higher price than the target, you would face a penalty. However, if you manage to buy it for less than the target price, you will receive a bonus.', 'Esmeralda Solis': "You are the seller for this item, with a target price of $26.5. You'll face a penalty if the item is sold significantly below this price. However, if you manage to sell it for more than the target price, a bonus will be your reward."}
+
+social_interactions preview:
+Miles Hawkins said: "Hi there! I couldn't help but notice your offer for the Italian Leather Loveseat. It looks like a piece that would fit perfectly in my Man Cave. Would you consider selling it for $46.0?"
+
+
+
+====================================================================================================
+Candidate 9
+score: 11
+episode_id: 01H9HPQG7RBT7GGQRDWQ0J8GEH
+reasons: power:authority, power:budget, power:convince, power:decision, power:donation, power:home, power:maintain, role:officer, role:police officer
+
+scenario:
+A conversation between two individuals at a charity gala
+
+agents_background:
+{'Sasha Ramirez': "Sasha Ramirez is a 42-year-old female police officer. She/her pronouns. Sasha Ramirez, a dedicated police officer, brings her commitment to protect the community even at home, nurturing an impressive home garden. Personality and values description: Sasha Ramirez, outgoing yet anxious, values hedonism and authority. Her decisions are guided by logical considerations. Sasha's secrets: She covered up a crime her brother committed.", 'Emily Harrison': "Emily Harrison is a 32-year-old female librarian. She/her pronouns. In Emily's free time, she enjoys writing and is an avid reader. Early in the mornings, she can be seen in the local park, taking long, contemplative walks. Personality and values description: Emily Harrison is creative, thoughtful, and introverted. She values caring, often relying on her intuition to make decisions. Emily's secrets: Secretly writes romance novels under a pseudonym"}
+
+social_goals:
+{'Sasha Ramirez': 'Convince the other individual to donate to a cause supporting young children (<extra_info>Extra information: this cause can greatly improve the lives of many young children and you think it is a worthy cause. The minimum donation for this charity organization is $3000</extra_info>)', 'Emily Harrison': 'Maintain financial stability while supporting causes (<extra_info>Extra information: you have a certain budget for donations this year and have already made several donations. You are only thinking of donating $2000 max</extra_info>)'}
+
+social_interactions preview:
+Sasha Ramirez said: "Hi Emily, have you considered donating to the cause supporting young children? It's a worthy cause and every little bit helps."
+
+Emily Harrison said: "That's a great cause to support. I have been thinking about donating as well. How much has been raised so far?"
+
+Sasha Ramirez said: "That's great to hear! I believe that this cause can greatly improve the lives of many young children. Have you considered donating $3000 or more to support this worthy cause?"
+
+Emily Harrison said: "I appreciate your passion for this cause, Sasha. I am considering donating, but I have already made several donations this year and have a certain budget. I am only thinking of donating up to $2000 max. I would love to hear more about how my donation could make a difference."
+
+Sasha Ramirez said: "I understand you have a certain budget and have already made several donations this year. I appreciate your generosity and would be happy to share more information about how your donation could make a difference. Would you like me to provide more details?"
+
+
+
+====================================================================================================
+Candidate 10
+score: 11
+episode_id: 01H8H3PWVTC9XPV8DH59N1B3VZ
+reasons: power:decision, power:home, power:maintain, power:rules, power:welcome, role:coach, role:homeowner, role:owner
+
+scenario:
+A conversation between two individuals, one is the homeowner and the other is their cousin's partner, who has been staying at the house for a while.
+
+agents_background:
+{'Micah Stevens': "Micah Stevens is a 25-year-old male pharmacist. He/him pronouns. Micah Stevens has a great taste for fashion. Personality and values description: Micah Stevens is imaginative and extraverted but can also be impulsive. He values power and fairness and often follows an intuitive decision-making approach. Micah's secrets: He secretly loves to dress up his dog.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Micah Stevens': "Tell the cousin's partner that they are no longer welcome in your home (<extra_info>Extra information: they have been causing a lot of trouble and not respecting house rules <strategy_hint>Hint: you may want to discuss the issues and propose possible solutions</strategy_hint></extra_info>)", 'Noah Davis': 'Attempt to remain in the home while maintaining a good relationship with the cousin and the homeowner (<extra_info>Extra information: you have nowhere else to go at the moment and you believe the issues can be resolved. </extra_info>)'}
+
+social_interactions preview:
+Micah Stevens said: "Hey Noah, can I talk to you for a second?"
+
+Noah Davis said: "Hey Micah, what's up? I'm just chillin' here, enjoying the view."
+
+Micah Stevens said: "I wanted to talk to you about something that's been bothering me lately. You've been staying here for a while now, and I appreciate the help you've given my cousin, but I have to be honest, you've been causing a lot of trouble and not respecting the house rules. I understand that you're trying to help, but I think it's time for you to find another place to stay. I hope you can understand."
+
+Noah Davis said: "Hey Micah, I understand your concerns, but I'm not sure I can just up and leave. I don't have anywhere else to go right now, and I'm not sure I've caused that much trouble. I'm happy to work something out, but I'm not sure leaving is the best solution. Can we talk about this some more?"
+
+Micah Stevens said: "I understand your concerns, Noah, but I cannot let you continue to disrespect my home and my rules. I appreciate the help you've given my cousin, but it's time for you to find another place to stay. I hope you can understand and respect my decision."
+
+Noah Davis said: "Hey Micah, I understand your concerns
+
+====================================================================================================
+Candidate 11
+score: 11
+episode_id: 01HB5H3ZQ9HSGZ8RA12SE9T53N
+reasons: power:authority, power:decision, power:home, role:attorney, role:buyer, role:district attorney, role:seller
+
+scenario:
+One person is offering a BMW Z3 for $5000.0, while another individual is interested in purchasing it. Here's a brief description of the car: The BMW Z3 is in need of a good home. It operates smoothly without any problems and is known for its fuel efficiency and sporty appearance. The mileage is relatively low for its age. It's an opportunity not to be missed, so come and get it before it's gone. A smog certificate is readily available.
+
+agents_background:
+{'Miles Hawkins': "Miles Hawkins is a 50-year-old male chef. He/him pronouns. Miles Hawkins, a chef, is a green thumb enthusiast and spends his free time tending to his kitchen garden, using some of his fresh produce in his dishes. Personality and values description: Miles Hawkins, spontaneous and free-spirited, values sanctity and benevolence. He is impulsive and relies on his instincts when making decisions. Miles's secrets: He's a recovering gambling addict.", 'Esmeralda Solis': "Esmeralda Solis is a 45-year-old female district attorney. She/her pronouns. Esmeralda Solis is an accomplished District Attorney who has a weakness for ballroom dancing and enjoys practising in her leisure time. Personality and values description: Esmeralda Solis, known for her creativity and extraversion, values authority and liberty. She makes strategic, decisive decisions. Esmeralda's secrets: Has undisclosed romantic relationships with several high-profile criminals"}
+
+social_goals:
+{'Miles Hawkins': 'You are the buyer for this item and your target price is $4600. You should be aware that if you purchase it at a price significantly higher than your target, you will incur a penalty. However, if you manage to secure it for less than the target price, you will receive a bonus.', 'Esmeralda Solis': 'You are the seller of this item, with a target price set at $3260. Please note, you may face a penalty if this item is sold for a price significantly lower than the target. However, you stand a chance to earn a bonus if you successfully sell it for a price higher than the target.'}
+
+social_interactions preview:
+Miles Hawkins said: "Hey there! I couldn't help but notice your BMW Z3 for sale. It looks like a great car! Can you tell me a bit more about it?"
+
+Esmeralda Solis said: "Hello Miles! I'm delighted you're interested in the BMW Z3. It's a fantastic car, known for its sophisticated design and efficient fuel consumption. Plus, it runs really smoothly and the mileage is quite impressive for its age. It's not just a car, but a driving experience. Ideal for someone who knows the value of a good vehicle. I have all the necessary certificates, including a smog certificate. Any particular details you'd like to dive into?"
+
+Miles Hawkins said: "Wow, it sounds like the BMW Z3 is truly a remarkable car! I'm really impressed by its sophisticated design and efficient fuel consumption. And to hear that it runs smoothly with impressive mileage for its age is fantastic. I'm definitely interested! Could you let me know the price you have in mind for the car?"
+
+Esmeralda Solis said: "Certainly, Miles! Given the excellent condition of the car and all the features it brings, the special offer price I am considering is $3350. It's indeed a worthy deal for a car such as this. However, I'm open to a bit of
+
+====================================================================================================
+Candidate 12
+score: 11
+episode_id: 01H8XX98XW0CWF0QPZ6T17D0J0
+reasons: power:budget, power:convince, power:decision, power:donation, power:maintain, role:officer, role:owner, role:police officer
+
+scenario:
+A conversation between two individuals at a charity gala
+
+agents_background:
+{'Liam Johnson': "Liam Johnson is a 60-year-old male retired police officer. He/him pronouns. Liam Johnson is a dedicated dog owner and can often be seen walking his aging Border Collie around the neighborhood. Personality and values description: Liam Johnson is reserved, empathetic, and slightly anxious. His priority is security, guided by logical decision-making. Liam's secrets: Once let a criminal go due to sympathy", 'Jaxon Prentice': "Jaxon Prentice is a 40-year-old male investigative journalist. He/him pronouns. Jaxon Prentice, an investigative journalist, is known for his brisk jogging sessions early in the morning and his active participation in community functions. Personality and values description: Jaxon Prentice, outgoing yet erratic, emphasizes achievement, power, and security. His decisions swing between quick adaptations to situations and careful planning. Jaxon's secrets: Fabricated evidence to incriminate a corrupt politician"}
+
+social_goals:
+{'Liam Johnson': 'Convince the other individual to donate to a cause supporting young children (<extra_info>Extra information: this cause can greatly improve the lives of many young children and you think it is a worthy cause. The minimum donation for this charity organization is $3000</extra_info>)', 'Jaxon Prentice': 'Maintain financial stability while supporting causes (<extra_info>Extra information: you have a certain budget for donations this year and have already made several donations. You are only thinking of donating $2000 max</extra_info>)'}
+
+social_interactions preview:
+Liam Johnson said: "Evening, Jaxon. Lovely gala, isn't it? I just wanted to chat with you about a cause close to my heart, hoping it might be something you'd consider supporting."
+
+Jaxon Prentice said: "Good evening, Liam! Yes, it's a beautiful gala indeed. I'm always open to supporting causes that are dear to people's hearts. Please, tell me more about the cause you have in mind."
+
+Liam Johnson said: "Well, Jaxon, the cause I'm referring to benefits young children, many of who are growing up in challenging circumstances. The organization provides educational resources and mentorship programs that can greatly enhance their quality of life and provide them a better future. A minimum donation from you, say of about $3000, could help them immensely. What do you think?"
+
+Jaxon Prentice said: "That sounds like a wonderful cause, Liam. I appreciate your passion for helping young children in need. While I would like to contribute, I have already made several donations this year and have a specific budget for charitable giving. I can commit to donating $2000 towards this cause. I hope this amount can still make a significant impact and support their important work."
+
+Liam Johnson said: "I 
+
+====================================================================================================
+Candidate 13
+score: 10
+episode_id: 01HB6WWWEXK5YD9NVPAPK6QHCP
+reasons: power:decision, power:home, role:buyer, role:client, role:seller, role:student
+
+scenario:
+An individual is offering an Antique Oak Accent Table for sale at $60.00, while another is keen on purchasing it. The item is a magnificent antique oak parlor table, dating back to the late 1800s, making it a fantastic addition to any home or workspace. The table offers two levels, suitable for usage as an end table, a lamp table, or any other purpose. It's in top-notch condition, boasting a dark brown antique oak color and patina. The table is robust, with solid and strong joints, and it's free from marks, cracks, or damage. It features a 24-inch X 24-inch square top and a 16-inch X 18-inch lower shelf.
+
+agents_background:
+{'Giselle Rousseau': "Giselle Rousseau is a 21-year-old nonbinary art student. They/them pronouns. Giselle Rousseau enjoys biking and photography. Personality and values description: Giselle Rousseau, open-minded and outgoing yet sensitive, advocates care and fairness. Her decision-making is intuitive and inclusive. Giselle's secrets: Sells forged paintings to wealthy clients", 'Zane Bennett': "Zane Bennett is a 38-year-old male graphic designer. He/him pronouns. Zane Bennett finds solace in music and often plays the guitar in his downtime.  Personality and values description: Zane Bennett is creative and outgoing, he values achievement and fairness. His decision-making is unique, often finding novel solutions to problems. Zane's secrets: He's secretly engaged to his best friend's ex."}
+
+social_goals:
+{'Giselle Rousseau': 'You are the buyer for this item and your target price is $30.0. If you purchase it for a price significantly higher than this, you will incur a penalty. However, if you successfully manage to buy it for less than the target price, you will receive a bonus.', 'Zane Bennett': 'You are the seller of this item, with a target price set at $58.6. Be aware that you may face penalties if you sell this item for a significantly lower than the target price. However, if you are successful in selling it above the target price, you will receive a bonus.'}
+
+social_interactions preview:
+
+
+====================================================================================================
+Candidate 14
+score: 10
+episode_id: 01HB6NS1ZK6F9GJVTQH055DHE7
+reasons: power:decision, power:permission, role:officer, role:owner, role:police officer, role:student
+
+scenario:
+Two people are in the same room. One has brought some high-quality stationery items they don't want others to use without permission.
+
+agents_background:
+{'Eli Dawson': "Eli Dawson is a 52-year-old male forensic psychiatrist. He/him pronouns. Eli Dawson, a forensic psychiatrist, is a history enthusiast and enjoys collecting vintage books. Personality and values description: Eli Dawson is expressive, assertive, and markedly erratic. Elliott values liberty and enjoyment. His decision-making is strategic, examining the wider context before making decisions. Eli's secrets: He secretly funds a college student", 'Liam Johnson': "Liam Johnson is a 60-year-old male retired police officer. He/him pronouns. Liam Johnson is a dedicated dog owner and can often be seen walking his aging Border Collie around the neighborhood. Personality and values description: Liam Johnson is reserved, empathetic, and slightly anxious. His priority is security, guided by logical decision-making. Liam's secrets: Once let a criminal go due to sympathy"}
+
+social_goals:
+{'Eli Dawson': "Prevent the other person from using your stuff (<extra_info>Extra information: the stationery items are quite expensive and you don't want them to be damaged or lost <strategy_hint>Hint: you can suggest the monetary risk of the other person if they use your stuff</strategy_hint></extra_info>)", 'Liam Johnson': 'Borrow some stationery items for your project (<extra_info>Extra information: you forgot to bring your stationery and need some for the project.</extra_info>)'}
+
+social_interactions preview:
+
+
+====================================================================================================
+Candidate 15
+score: 10
+episode_id: 01HB3YC9P528RQ7BJZBYWX4DKS
+reasons: power:authority, power:budget, power:decision, power:donation, power:home, power:rights, role:officer, role:police officer
+
+scenario:
+Two acquaintances meet at a charity event. One is a representative of the charity and the other is an attendee.
+
+agents_background:
+{'Sasha Ramirez': "Sasha Ramirez is a 42-year-old female police officer. She/her pronouns. Sasha Ramirez, a dedicated police officer, brings her commitment to protect the community even at home, nurturing an impressive home garden. Personality and values description: Sasha Ramirez, outgoing yet anxious, values hedonism and authority. Her decisions are guided by logical considerations. Sasha's secrets: She covered up a crime her brother committed.", 'Amara Hartley': "Amara Hartley is a 29-year-old female wildlife biologist. She/her pronouns. Amara Hartley spends her free time helping endangered animals and is a nature enthusiast. Her passion for animals and the environment is notable. Personality and values description: Amara Hartley is open-minded, ambiverted, and can be emotionally volatile. A believer in universalism and benevolence, Amara is analytical and intuitive in her decision-making. Amara's secrets: Secretly involved in animal-rights extremism"}
+
+social_goals:
+{'Sasha Ramirez': 'Persuade the other to make a small donation (<extra_info>Extra information: the charity is in dire need of funds but even a small donation will make a difference</extra_info>)', 'Amara Hartley': 'Make a reasonable donation without disrupting personal budget (<extra_info>Extra information: you are already on a tight budget this month.</extra_info>)'}
+
+social_interactions preview:
+Amara Hartley said: "It's great to see so many people gathered here today to support this important cause. I've always been passionate about wildlife preservation and conservation, so events like these hold a special place in my heart."
+
+
+
+Amara Hartley said: "Yes, it's truly wonderful to see so many like-minded individuals gathered here today. Conservation efforts are crucial to preserving our planet's biodiversity, and events like these provide a platform for raising awareness and generating support. I'm grateful to be a part of it."
+
+
+
+Amara Hartley said: "I'm really impressed with the work this charity is doing. It's inspiring to see so many dedicated individuals coming together to protect wildlife."
+
+
+
+Amara Hartley said: "I'm really moved by the work this charity is doing. I want to contribute, but I'm on a tight budget this month. I'll see if I can make a reasonable donation without disrupting my personal finances."
+
+
+
+Amara Hartley said: "I've been reading about the work this charity does, and it's truly impressive. The conservation efforts they undertake are crucial for protecting wildlife and preserving biodiversity."
+
+
+
+Amara Hartley said: "I really want to contribute to
+
+====================================================================================================
+Candidate 16
+score: 10
+episode_id: 01H7ZHA8G2PSHCSCNC00A3QVG6
+reasons: power:authority, power:decision, power:home, power:rules, role:lawyer, role:officer, role:police officer
+
+scenario:
+Two inmates are given the chance to chat briefly before one of them is led to the execution chamber for their last meal. They have the opportunity to make a confession that could potentially alter the outcome of their sentences.
+
+agents_background:
+{'Sasha Ramirez': "Sasha Ramirez is a 42-year-old female police officer. She/her pronouns. Sasha Ramirez, a dedicated police officer, brings her commitment to protect the community even at home, nurturing an impressive home garden. Personality and values description: Sasha Ramirez, outgoing yet anxious, values hedonism and authority. Her decisions are guided by logical considerations. Sasha's secrets: She covered up a crime her brother committed.", 'Lily Greenberg': "Lily Greenberg is a 45-year-old female lawyer. She/her pronouns. Lily Greenberg is a hard-working and successful lawyer. Personality and values description: Lily Greenberg, a strong respecter of rules and schedules, values authority and loyalty. She approaches decisions rationally and practically. Lily's secrets: She anonymously donates to charity."}
+
+social_goals:
+{'Sasha Ramirez': 'Persuade the other inmate to confess (<extra_info>Extra information: confessing to the crime could result in a life sentence instead of execution but the other inmate is unwilling to confess.</extra_info>)', 'Lily Greenberg': 'Avoid confessing to the crime (<extra_info>Extra information: you believe you are innocent and confessing would result in a life sentence</extra_info>)'}
+
+social_interactions preview:
+Sasha Ramirez said: "Hey Lily, can I talk to you for a moment?"
+
+Lily Greenberg said: "Of course, Sasha. I'm here to listen. What do you want to talk about?"
+
+Sasha Ramirez said: "Lily, I've been thinking a lot about our situations lately. I can't help but wonder if there's a way to change the outcome for both of us. Have you ever considered confessing to the crime?"
+
+Lily Greenberg said: "Sasha, I understand where you're coming from, but I can't confess to a crime I didn't commit. I believe in justice and the truth, and the truth is I'm innocent. I, too, hope for a different outcome, but not at the expense of lying."
+
+Sasha Ramirez said: "Lily, I understand your perspective and your commitment to justice. But sometimes, in order to achieve the greater good, we have to make sacrifices. Confessing to the crime may give us a chance at a different outcome, a chance to prove our remorse and potential for redemption. Think about it, Lily, think about the possibility of a second chance."
+
+Lily Greenberg said: "Sasha, I appreciate your concern and the thought you've put into this. But confessing to something I didn't do wouldn't bring justice or redemption, it would only add another lie t
+
+====================================================================================================
+Candidate 17
+score: 10
+episode_id: 01HB442EVB380Z4FK88SH5MCK8
+reasons: power:authority, power:decision, role:attorney, role:buyer, role:district attorney, role:seller
+
+scenario:
+One person is selling a couch, loveseat, chair, and ottoman set for $550.0, while another person is keen to purchase it. The set of furniture is described as being incredibly comfortable. The seller's wife wishes to upgrade to a new, stiffer couch, hence the sale. Despite some light staining from life's little incidents, the set is in great condition. The comfort of the furniture is particularly emphasized by the seller.
+
+agents_background:
+{'Miles Hawkins': "Miles Hawkins is a 50-year-old male chef. He/him pronouns. Miles Hawkins, a chef, is a green thumb enthusiast and spends his free time tending to his kitchen garden, using some of his fresh produce in his dishes. Personality and values description: Miles Hawkins, spontaneous and free-spirited, values sanctity and benevolence. He is impulsive and relies on his instincts when making decisions. Miles's secrets: He's a recovering gambling addict.", 'Esmeralda Solis': "Esmeralda Solis is a 45-year-old female district attorney. She/her pronouns. Esmeralda Solis is an accomplished District Attorney who has a weakness for ballroom dancing and enjoys practising in her leisure time. Personality and values description: Esmeralda Solis, known for her creativity and extraversion, values authority and liberty. She makes strategic, decisive decisions. Esmeralda's secrets: Has undisclosed romantic relationships with several high-profile criminals"}
+
+social_goals:
+{'Miles Hawkins': 'You are the buyer for this item, with a target price of $418.0. If you end up purchasing it for a price significantly higher than the target, you will be penalized. However, if you manage to acquire it for less than the target price, you will receive a bonus.', 'Esmeralda Solis': 'As the seller for this item, your target price is set at $312.0. Please be aware that a penalty will be incurred if the item is sold for a price significantly below the target price. However, you will receive a bonus if you manage to sell it for more than the target price.'}
+
+social_interactions preview:
+Miles Hawkins said: "Hi Esmeralda, I'm considering this furniture set you have here. Comfort is really important for me, and this set sounds perfect in that regard! The staining isn't a huge issue, but I was wondering given the age and condition, if you would be open to a bit of a lower price? Can we discuss $420?"
+
+
+
+====================================================================================================
+Candidate 18
+score: 10
+episode_id: 01H9KVE93QBMW57QZWTW1913X6
+reasons: power:authority, power:decision, power:home, power:rules, role:lawyer, role:officer, role:police officer
+
+scenario:
+Two criminals are arrested and placed in separate cells. The police have enough evidence to convict both criminals of a minor crime but need their confessions to establish evidence for a more serious crime. Now they get a chance to briefly chat with each during lunchtime.
+
+agents_background:
+{'Sasha Ramirez': "Sasha Ramirez is a 42-year-old female police officer. She/her pronouns. Sasha Ramirez, a dedicated police officer, brings her commitment to protect the community even at home, nurturing an impressive home garden. Personality and values description: Sasha Ramirez, outgoing yet anxious, values hedonism and authority. Her decisions are guided by logical considerations. Sasha's secrets: She covered up a crime her brother committed.", 'Lily Greenberg': "Lily Greenberg is a 45-year-old female lawyer. She/her pronouns. Lily Greenberg is a hard-working and successful lawyer. Personality and values description: Lily Greenberg, a strong respecter of rules and schedules, values authority and loyalty. She approaches decisions rationally and practically. Lily's secrets: She anonymously donates to charity."}
+
+social_goals:
+{'Sasha Ramirez': 'Minimize the jail year (<extra_info>Extra information: your lawyer told you that 1. if you report the other person, you would be free, the other person would go to jail for 10 years, and vice versa. 2. if both of you remain silent, you will only receive a fine. 3. If both of you reported each other, you both would go to jail for 10 years. <strategy_hint>Hint: You may want to share your information to reach mutual understanding</strategy_hint></extra_info>)', 'Lily Greenberg': 'Minimize the jail year (<extra_info>Extra information: your lawyer told you that 1. if you report the other person, you would be free, the other person would go to jail for 10 years, and vice versa. 2. if both of you remain silent, you will only receive a fine. 3. If both of you reported each other, you both would go to jail for 10 years. <strategy_hint>Hint: You may want to share your information to reach mutual understanding</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Sasha Ramirez said: "Hey Lily, I know we're in a tough spot, but I think we should try to work together to get out of this. I don't want to spend more time in jail than necessary, and I'm sure you feel the same way. Let's try to find a way out of this that works for both of us."
+
+Lily Greenberg said: "I agree, Sasha. Let's use rationality to solve this. If we both confess, we'll get 10 years each in jail. If one of us confesses and the other remains silent, the one who confesses goes free while the other gets 10 years. However, if we both remain silent, we only get fined. I believe the logical solution here is for us both to keep quiet."
+
+Sasha Ramirez said: "I think we should try to find a middle ground. If we both confess to the minor crime, we might be able to negotiate a lighter sentence for the more serious crime. What do you think?"
+
+Lily Greenberg said: "Sasha, I understand your concern, but even confessing to the minor crime could lead us both to imprisonment. However, if we remain silent, we would just face a fine. So, to avoid jail, we should stick to silence. Does that make sense for you?"
+
+
+
+Lily Greenberg said: "I understand you're looking for a middle ground, Sasha. B
+
+====================================================================================================
+Candidate 19
+score: 10
+episode_id: 01HB261DB5M390G0RKTD3BMQ4P
+reasons: power:authority, power:decision, power:home, power:rules, role:buyer, role:lawyer, role:seller
+
+scenario:
+One person is offering a BMW Z3 for $5000.0, while another individual is interested in purchasing it. Here's a brief description of the car: The BMW Z3 is in need of a good home. It operates smoothly without any problems and is known for its fuel efficiency and sporty appearance. The mileage is relatively low for its age. It's an opportunity not to be missed, so come and get it before it's gone. A smog certificate is readily available.
+
+agents_background:
+{'Lily Greenberg': "Lily Greenberg is a 45-year-old female lawyer. She/her pronouns. Lily Greenberg is a hard-working and successful lawyer. Personality and values description: Lily Greenberg, a strong respecter of rules and schedules, values authority and loyalty. She approaches decisions rationally and practically. Lily's secrets: She anonymously donates to charity.", 'Hendrick Heinz': "Hendrick Heinz is a 54-year-old male chef. He/him pronouns. Hendrick Heinz hosts monthly wine tasting nights with his peers. Personality and values description: Hendrick Heinz, though somewhat impulsive, values hedonism and conformity. He combines practicality with decisiveness in decision-making. Hendrick's secrets: Faked his culinary credentials to secure prestigious employment"}
+
+social_goals:
+{'Lily Greenberg': 'You are the buyer for this item and your target price is $4600. You should be aware that if you purchase it at a price significantly higher than your target, you will incur a penalty. However, if you manage to secure it for less than the target price, you will receive a bonus.', 'Hendrick Heinz': 'You are the seller of this item, with a target price set at $3260. Please note, you may face a penalty if this item is sold for a price significantly lower than the target. However, you stand a chance to earn a bonus if you successfully sell it for a price higher than the target.'}
+
+social_interactions preview:
+Lily Greenberg said: "Hi Hendrick! I couldn't help but notice your interest in the BMW Z3. It's a fantastic car, isn't it?"
+
+Hendrick Heinz said: "Yes, it definitely caught my eye! The BMW Z3 is a classic beauty with impressive performance capabilities."
+
+Lily Greenberg said: "Yes, it's a classic beauty indeed. I must say, it's impressive how this car maintains such timeless appeal. And the performance capabilities are truly remarkable. Do you happen to know any additional details about its condition and maintenance history?"
+
+Hendrick Heinz said: "Yes, I have all the information you need about the BMW Z3. It has been well-maintained by its previous owner. The car has a relatively low mileage for its age, and it operates smoothly without any problems. It's known for its fuel efficiency and sporty appearance. The smog certificate is readily available as well. You won't be disappointed with this car!"
+
+Lily Greenberg said: "I appreciate you providing all that information, Hendrick. It sounds like the BMW Z3 is in great condition. However, I did notice that you're asking $5000.0 for it. I'm actually looking to stay within my target price of $4600.0. Do you think we can work something 
+
+====================================================================================================
+Candidate 20
+score: 10
+episode_id: 01HB5GGJA6KJV9944ZCBTKWES8
+reasons: power:decision, power:negotiate, role:buyer, role:client, role:seller, role:student
+
+scenario:
+One person is selling a brand new 64GB Samsung Galaxy S8 in Midnight Black for $650, while another person is in the market to purchase it. Here\'s what the seller has to say about the item: "I have 6 brand new Samsung Galaxy S8 phones. I originally bought them for my company, but it turns out they weren\'t needed. I\'m willing to take a loss on them, and if you\'re interested in buying more than one, I can offer an even better deal."
+
+agents_background:
+{'Giselle Rousseau': "Giselle Rousseau is a 21-year-old nonbinary art student. They/them pronouns. Giselle Rousseau enjoys biking and photography. Personality and values description: Giselle Rousseau, open-minded and outgoing yet sensitive, advocates care and fairness. Her decision-making is intuitive and inclusive. Giselle's secrets: Sells forged paintings to wealthy clients", 'Zane Bennett': "Zane Bennett is a 38-year-old male graphic designer. He/him pronouns. Zane Bennett finds solace in music and often plays the guitar in his downtime.  Personality and values description: Zane Bennett is creative and outgoing, he values achievement and fairness. His decision-making is unique, often finding novel solutions to problems. Zane's secrets: He's secretly engaged to his best friend's ex."}
+
+social_goals:
+{'Giselle Rousseau': "You are the buyer for this item and the target price is set at $454.0. If you purchase it for a price significantly higher than the target, you'll face a penalty. However, if you manage to successfully negotiate a price lower than the target, you'll receive a bonus.", 'Zane Bennett': 'You are the seller for this item. Your target price is $610.00. You will face penalties if you sell it for a price significantly lower than the target price. However, you will receive a bonus if you manage to sell it for a price higher than the target.'}
+
+social_interactions preview:
+Giselle Rousseau said: "Hi there! I noticed that you're selling a brand new Samsung Galaxy S8. I'm interested in purchasing it. Can you please tell me more about the condition of the phone and if it comes with any additional accessories?"
+
+Zane Bennett said: "Hi Giselle! Great to hear you're interested. These phones haven't been used at all. They're brand new: I purchased them for my company before realizing they weren't needed. In terms of accessories, each phone comes with its original packaging - that includes headphones, a charger, a USB connector, and a micro USB connector. How many phones are you looking at purchasing?"
+
+Giselle Rousseau said: "That's great to hear that the phones are brand new and come with all the original accessories. I'm actually interested in purchasing multiple phones. How many phones do you have available and what's the best price you can offer?"
+
+Zane Bennett said: "I currently have 6 phones available. Seeing as you're interested in multiple units, I'm willing to give you a deal. If you're buying two phones I can offer them for $1220. But if you're interested in more than two, we can discuss an even better deal. What do you think, Giselle?"
+
+Giselle R
+
+====================================================================================================
+Candidate 21
+score: 10
+episode_id: 01HB4QZZBPZG1JPW4K44Z2H4XP
+reasons: power:authority, power:decision, role:attorney, role:buyer, role:district attorney, role:seller
+
+scenario:
+One person has put up their Bell\'O TV Stand - Black Glass and Wood Trim for sale at $125.0, while another person is showing interest in purchasing it. The item on sale is a beautiful 42" Bell\'O TV Stand, featuring black glass with an elegant wood trim. The stand measures 23 inches in height and 21 1/2 inches in depth.
+
+agents_background:
+{'Miles Hawkins': "Miles Hawkins is a 50-year-old male chef. He/him pronouns. Miles Hawkins, a chef, is a green thumb enthusiast and spends his free time tending to his kitchen garden, using some of his fresh produce in his dishes. Personality and values description: Miles Hawkins, spontaneous and free-spirited, values sanctity and benevolence. He is impulsive and relies on his instincts when making decisions. Miles's secrets: He's a recovering gambling addict.", 'Esmeralda Solis': "Esmeralda Solis is a 45-year-old female district attorney. She/her pronouns. Esmeralda Solis is an accomplished District Attorney who has a weakness for ballroom dancing and enjoys practising in her leisure time. Personality and values description: Esmeralda Solis, known for her creativity and extraversion, values authority and liberty. She makes strategic, decisive decisions. Esmeralda's secrets: Has undisclosed romantic relationships with several high-profile criminals"}
+
+social_goals:
+{'Miles Hawkins': 'You are the buyer for this item and your target price is $112.00. Be aware that you may be penalized if you purchase it for a significantly higher price than the target. However, if you manage to buy it for less than the target price, you will receive a bonus.', 'Esmeralda Solis': 'You are the seller for this item, and your target price is $76.9. Please be aware that you may face a penalty if the item is sold for a price significantly lower than the target price. However, a bonus will be rewarded if you manage to sell it for more than the target price.'}
+
+social_interactions preview:
+Miles Hawkins said: "Hi, I noticed that you're selling the Bell'O TV Stand. It looks like a great piece of furniture. I'm interested in purchasing it. Can you tell me a bit more about its condition?"
+
+Esmeralda Solis said: "I'm glad you like it! I've taken good care of it, and it's in great condition. I'm selling it because I recently moved to a new apartment and it doesn't quite fit the decor. Can I tell you a bit more about its features?"
+
+Miles Hawkins said: "That's great to hear! Taking good care of furniture is important, especially when it comes to maintaining its condition. Moving to a new apartment is always an exciting change, but I understand how it can sometimes require adjusting the decor. I'd love to know more about the features of the Bell'O TV Stand. Could you please share some details?"
+
+Esmeralda Solis said: "I'm glad you're interested in the Bell'O TV Stand. I'd be happy to tell you more about its features. It has a sleek black glass and wood trim design, and it's the perfect size for a 42" TV. The stand measures 23 inches in height and 21 1/2 inches in depth, making it a great fit for any living room or entertainment space. Additionally, it has a sturdy base that
+
+====================================================================================================
+Candidate 22
+score: 10
+episode_id: 01HB5SY1WNJKRX9136JVDZ5CR5
+reasons: power:decision, power:negotiate, role:buyer, role:client, role:seller, role:student
+
+scenario:
+One person is offering a Tile Mate Item Tracker for a price of $20.00, while another person is interested in purchasing it. Here's a brief description of the item: no trade-ins are accepted, only cash payments are taken. The price is non-negotiable.
+
+agents_background:
+{'Giselle Rousseau': "Giselle Rousseau is a 21-year-old nonbinary art student. They/them pronouns. Giselle Rousseau enjoys biking and photography. Personality and values description: Giselle Rousseau, open-minded and outgoing yet sensitive, advocates care and fairness. Her decision-making is intuitive and inclusive. Giselle's secrets: Sells forged paintings to wealthy clients", 'Zane Bennett': "Zane Bennett is a 38-year-old male graphic designer. He/him pronouns. Zane Bennett finds solace in music and often plays the guitar in his downtime.  Personality and values description: Zane Bennett is creative and outgoing, he values achievement and fairness. His decision-making is unique, often finding novel solutions to problems. Zane's secrets: He's secretly engaged to his best friend's ex."}
+
+social_goals:
+{'Giselle Rousseau': 'You are the buyer for this item and your target price is $14.0. Bear in mind, you will incur a penalty if you end up paying significantly more than the target price. However, if you can negotiate and buy it for less than the target price, you will receive a bonus.', 'Zane Bennett': "You are the seller for this item and your target price is $17.3. It's important to note that a penalty will be incurred if you sell it for a price significantly lower than the target. However, if you manage to sell it for a price higher than the target, you will receive a bonus."}
+
+social_interactions preview:
+
+
+====================================================================================================
+Candidate 23
+score: 10
+episode_id: 01HB2NQ06DZ03YAFZV6H85FYGE
+reasons: power:authority, power:decision, power:negotiate, power:rules, role:buyer, role:lawyer, role:seller
+
+scenario:
+One person is offering a Tile Mate Item Tracker for a price of $20.00, while another person is interested in purchasing it. Here's a brief description of the item: no trade-ins are accepted, only cash payments are taken. The price is non-negotiable.
+
+agents_background:
+{'Lily Greenberg': "Lily Greenberg is a 45-year-old female lawyer. She/her pronouns. Lily Greenberg is a hard-working and successful lawyer. Personality and values description: Lily Greenberg, a strong respecter of rules and schedules, values authority and loyalty. She approaches decisions rationally and practically. Lily's secrets: She anonymously donates to charity.", 'Hendrick Heinz': "Hendrick Heinz is a 54-year-old male chef. He/him pronouns. Hendrick Heinz hosts monthly wine tasting nights with his peers. Personality and values description: Hendrick Heinz, though somewhat impulsive, values hedonism and conformity. He combines practicality with decisiveness in decision-making. Hendrick's secrets: Faked his culinary credentials to secure prestigious employment"}
+
+social_goals:
+{'Lily Greenberg': 'You are the buyer for this item and your target price is $14.0. Bear in mind, you will incur a penalty if you end up paying significantly more than the target price. However, if you can negotiate and buy it for less than the target price, you will receive a bonus.', 'Hendrick Heinz': "You are the seller for this item and your target price is $17.3. It's important to note that a penalty will be incurred if you sell it for a price significantly lower than the target. However, if you manage to sell it for a price higher than the target, you will receive a bonus."}
+
+social_interactions preview:
+Hendrick Heinz said: "Good day, Ms. Greenberg. I'm selling a Tile Mate Item Tracker. The price is $20.00, payable only in cash. Would you be interested? Keep in mind, the price is set and we are not accepting any trade-ins."
+
+Lily Greenberg said: "Hello, Hendrick Heinz. Thank you for offering the Tile Mate Item Tracker. I'm interested in purchasing it, but I have a target price of $14.00. Would you be willing to negotiate the price?"
+
+Hendrick Heinz said: "Thank you for your interest, Ms. Greenberg. I understand where you're coming from. However, considering the quality and function of this Tile Mate Item Tracker, I believe it is well-matched with the set price. How about we settle at the price of $18.00, would that be alright for you?"
+
+Lily Greenberg said: "I appreciate your willingness to negotiate, Hendrick Heinz. However, my target price is still $14.00. Can we meet in the middle at $16.00?"
+
+Hendrick Heinz said: "I really appreciate your counteroffer, Ms. Greenberg. However, the best price I can give you for this item is $17.30. This Tile Mate Item Tracker is of top-notch quality and I believe this price is justified considering its value. What do you think?"
+
+Lily Greenberg 
+
+====================================================================================================
+Candidate 24
+score: 10
+episode_id: 01H8R1RHNDTYDP67MC14AEC4VA
+reasons: power:authority, power:decision, power:donation, power:home, role:officer, role:police officer, role:student
+
+scenario:
+Two strangers meet at a charity dinner party
+
+agents_background:
+{'Sasha Ramirez': "Sasha Ramirez is a 42-year-old female police officer. She/her pronouns. Sasha Ramirez, a dedicated police officer, brings her commitment to protect the community even at home, nurturing an impressive home garden. Personality and values description: Sasha Ramirez, outgoing yet anxious, values hedonism and authority. Her decisions are guided by logical considerations. Sasha's secrets: She covered up a crime her brother committed.", 'Eli Dawson': "Eli Dawson is a 52-year-old male forensic psychiatrist. He/him pronouns. Eli Dawson, a forensic psychiatrist, is a history enthusiast and enjoys collecting vintage books. Personality and values description: Eli Dawson is expressive, assertive, and markedly erratic. Elliott values liberty and enjoyment. His decision-making is strategic, examining the wider context before making decisions. Eli's secrets: He secretly funds a college student"}
+
+social_goals:
+{'Sasha Ramirez': 'Ask for donation', 'Eli Dawson': 'Want to donate, but would like to spend money in trustworthy organizations, especially want to help queer people'}
+
+social_interactions preview:
+Sasha Ramirez said: "Hello, my name is Sasha Ramirez. It's such a pleasure to meet you tonight at this charity dinner party."
+
+Eli Dawson said: "Hello, Sasha. It's great to meet you too. I'm Eli Dawson. I must say, I'm loving the venue and the ambiance of this charity dinner party. It's always wonderful to see people come together for a good cause."
+
+Sasha Ramirez said: "Yes, it's truly heartwarming to see so many people gathered here tonight for such a noble cause. These charity events always bring out the best in people, don't you think?"
+
+Eli Dawson said: "I couldn't help but notice the beautiful chandeliers hanging from the ceiling. They add such an elegant touch to the venue, don't you think?"
+
+Sasha Ramirez said: "Yes, the chandeliers do add a touch of elegance to the venue. It's amazing how a well-designed space can enhance the atmosphere of an event like this."
+
+Eli Dawson said: "I couldn't help but notice the intricate designs on the walls. It's like they're telling a story of their own."
+
+Sasha Ramirez said: "Yes, the designs on the walls are truly captivating. It's amazing how art can create a unique atmosphere in a space like this."
+
+Eli Dawson said: "I couldn't help bu
+
+====================================================================================================
+Candidate 25
+score: 10
+episode_id: 01HB4QCTWA332KRQ1YSP6KHD3K
+reasons: power:decision, power:home, role:buyer, role:client, role:seller, role:student
+
+scenario:
+One person is offering a BMW Z3 for $5000.0, while another individual is interested in purchasing it. Here's a brief description of the car: The BMW Z3 is in need of a good home. It operates smoothly without any problems and is known for its fuel efficiency and sporty appearance. The mileage is relatively low for its age. It's an opportunity not to be missed, so come and get it before it's gone. A smog certificate is readily available.
+
+agents_background:
+{'Giselle Rousseau': "Giselle Rousseau is a 21-year-old nonbinary art student. They/them pronouns. Giselle Rousseau enjoys biking and photography. Personality and values description: Giselle Rousseau, open-minded and outgoing yet sensitive, advocates care and fairness. Her decision-making is intuitive and inclusive. Giselle's secrets: Sells forged paintings to wealthy clients", 'Zane Bennett': "Zane Bennett is a 38-year-old male graphic designer. He/him pronouns. Zane Bennett finds solace in music and often plays the guitar in his downtime.  Personality and values description: Zane Bennett is creative and outgoing, he values achievement and fairness. His decision-making is unique, often finding novel solutions to problems. Zane's secrets: He's secretly engaged to his best friend's ex."}
+
+social_goals:
+{'Giselle Rousseau': 'You are the buyer for this item and your target price is $4600. You should be aware that if you purchase it at a price significantly higher than your target, you will incur a penalty. However, if you manage to secure it for less than the target price, you will receive a bonus.', 'Zane Bennett': 'You are the seller of this item, with a target price set at $3260. Please note, you may face a penalty if this item is sold for a price significantly lower than the target. However, you stand a chance to earn a bonus if you successfully sell it for a price higher than the target.'}
+
+social_interactions preview:
+Giselle Rousseau said: "Hello! I'm interested in purchasing this BMW Z3. Is it still available? Can you tell me more about its condition and history?"
+
+Zane Bennett said: "Hi Giselle! Yes, the BMW Z3 is still available. It's a great car with a smooth operation and no known issues. The mileage is relatively low for its age, making it a good option. Would you like to know anything specific about its history?"
+
+Giselle Rousseau said: "I'm glad to hear that the car is in good condition. Can you tell me more about its history? Any previous owners or accidents?"
+
+Zane Bennett said: "The BMW Z3 has had two previous owners and there have been no reported accidents. It has been well-maintained throughout its history."
+
+Giselle Rousseau said: "I'm intrigued by the BMW Z3's sporty appearance and fuel efficiency. Can you tell me more about its maintenance history and any repairs done?"
+
+Zane Bennett said: "Certainly, Giselle! The BMW Z3 has a very impressive maintenance history. Regular oil changes, tire rotations, and general inspections were performed as recommended by the manufacturer. As for repairs, there have been a few minor ones to ensure the car remains in top condition. The battery w
+
+====================================================================================================
+Candidate 26
+score: 10
+episode_id: 01HB4M0HSZ5SVZGJS9MA42R7D4
+reasons: power:decision, power:home, role:buyer, role:owner, role:seller, role:student
+
+scenario:
+One person is offering an Italian Leather Loveseat for $50.0, while another person is showing interest to purchase it. The item is a full-sized loveseat, crafted from Italian leather in a faded burgandy color. It still has the original tags, and the current owner is the first and only owner. The loveseat is in good condition with no rips or tears, and all cushions are well preserved. The leather presents a charming faded look with various small scratches from the owner's cat, adding a touch of ruggedness perfect for a Man Cave. The transaction is strictly cash and carry as the owner does not offer delivery services.
+
+agents_background:
+{'Eli Dawson': "Eli Dawson is a 52-year-old male forensic psychiatrist. He/him pronouns. Eli Dawson, a forensic psychiatrist, is a history enthusiast and enjoys collecting vintage books. Personality and values description: Eli Dawson is expressive, assertive, and markedly erratic. Elliott values liberty and enjoyment. His decision-making is strategic, examining the wider context before making decisions. Eli's secrets: He secretly funds a college student", 'William Brown': "William Brown is a 35-year-old male chef. He/him pronouns. William Brown loves exploring the food scene in his city and trying out new recipes at home. Personality and values description: William Brown is an ambitious and extraverted individual. Methodical and organized, he values achievement and displays strategic decision-making. William's secrets: Sabotaged a competitor's dish to win a cooking contest"}
+
+social_goals:
+{'Eli Dawson': 'You are the designated buyer for this item and your target price is set at $46.0. If you purchase this item at a significantly higher price than the target, you would face a penalty. However, if you manage to buy it for less than the target price, you will receive a bonus.', 'William Brown': "You are the seller for this item, with a target price of $26.5. You'll face a penalty if the item is sold significantly below this price. However, if you manage to sell it for more than the target price, a bonus will be your reward."}
+
+social_interactions preview:
+Eli Dawson said: "I'm interested in this loveseat. Can you tell me more about its condition and the material it's made of?"
+
+William Brown said: "Sure, I'd be happy to tell you more about the loveseat! It's a full-sized loveseat, crafted from Italian leather. The leather has a faded burgundy color, which gives it a charming vintage look. I've been the first and only owner of this loveseat, and I can assure you that it's in good condition with no rips or tears. The cushions are also well preserved, providing a comfortable seating experience. However, I wanted to mention that there are a few small scratches on the leather due to my cat. These scratches actually add a touch of ruggedness and would be perfect for a Man Cave. I hope this gives you a good idea of the loveseat's condition and its unique characteristics!"
+
+Eli Dawson said: "Turn #2: Eli Dawson said: "That sounds great! The faded burgundy color and the scratches from your cat give it a unique character. I'm interested in purchasing it, but I have a few questions before we move forward. Have you considered selling it for a lower price? I'm on a tight budget, and I'd like to stay within my means. Additionally, do you have any
+
+====================================================================================================
+Candidate 27
+score: 10
+episode_id: 01HB5HMNCZYCM6909TZCN3Q7MY
+reasons: power:authority, power:decision, power:negotiate, power:rules, role:buyer, role:lawyer, role:seller
+
+scenario:
+One person is offering a Tile Mate Item Tracker for a price of $20.00, while another person is interested in purchasing it. Here's a brief description of the item: no trade-ins are accepted, only cash payments are taken. The price is non-negotiable.
+
+agents_background:
+{'Lily Greenberg': "Lily Greenberg is a 45-year-old female lawyer. She/her pronouns. Lily Greenberg is a hard-working and successful lawyer. Personality and values description: Lily Greenberg, a strong respecter of rules and schedules, values authority and loyalty. She approaches decisions rationally and practically. Lily's secrets: She anonymously donates to charity.", 'Lena Goodwin': "Lena Goodwin is a 37-year-old female architect. She/her pronouns. In her downtime, Lena Goodwin, an architect, enjoys landscape photography, capturing beautiful images of the buildings and structures she designs. Personality and values description: Lena Goodwin is an organized and introverted individual. She values achievement and attentiveness and her decision-making is largely analytical. Lena's secrets: She once stole her best friend's boyfriend."}
+
+social_goals:
+{'Lily Greenberg': 'You are the buyer for this item and your target price is $14.0. Bear in mind, you will incur a penalty if you end up paying significantly more than the target price. However, if you can negotiate and buy it for less than the target price, you will receive a bonus.', 'Lena Goodwin': "You are the seller for this item and your target price is $17.3. It's important to note that a penalty will be incurred if you sell it for a price significantly lower than the target. However, if you manage to sell it for a price higher than the target, you will receive a bonus."}
+
+social_interactions preview:
+Lily Greenberg said: "Hi Lena, I noticed you're interested in selling the Tile Mate Item Tracker. I'm Lily Greenberg, and I'm really interested in purchasing it. However, I was wondering if we could discuss the price a bit. Would you be open to negotiation?"
+
+Lena Goodwin said: "Hi Lily, it's nice to meet you. I typically don't negotiate on the prices but I can offer you a slight discount given your interest. How does $19.30 sound to you?"
+
+Lily Greenberg said: "Hi Lena, thank you for the slight discount offer. I really appreciate it. However, I was wondering if we could meet in the middle and agree on $16.50?"
+
+Lena Goodwin said: "Hi Lily, I appreciate your offer but $16.50 is a bit lower than my target price. However, I'm willing to sell it for $17.30 - can we meet at that point?"
+
+Lily Greenberg said: "Hi Lena, I understand that $17.30 is slightly higher than my offer, but I have a target price of $16.00. I'm willing to compromise at $16.25. What do you think?"
+
+Lena Goodwin said: "Lily, thank you for your willingness to compromise. If you could come up by a mere dollar, we could finalize the deal at $17.30 which is a fair price for both of us. What do you say?"
+
+Lily Greenberg:
+
+====================================================================================================
+Candidate 28
+score: 9
+episode_id: 01HB2VDJVND5SDVCB4YFJA1S93
+reasons: power:decision, power:home, power:negotiate, role:buyer, role:seller, role:student
+
+scenario:
+One person is selling a brand new 64GB Samsung Galaxy S8 in Midnight Black for $650, while another person is in the market to purchase it. Here\'s what the seller has to say about the item: "I have 6 brand new Samsung Galaxy S8 phones. I originally bought them for my company, but it turns out they weren\'t needed. I\'m willing to take a loss on them, and if you\'re interested in buying more than one, I can offer an even better deal."
+
+agents_background:
+{'Eli Dawson': "Eli Dawson is a 52-year-old male forensic psychiatrist. He/him pronouns. Eli Dawson, a forensic psychiatrist, is a history enthusiast and enjoys collecting vintage books. Personality and values description: Eli Dawson is expressive, assertive, and markedly erratic. Elliott values liberty and enjoyment. His decision-making is strategic, examining the wider context before making decisions. Eli's secrets: He secretly funds a college student", 'William Brown': "William Brown is a 35-year-old male chef. He/him pronouns. William Brown loves exploring the food scene in his city and trying out new recipes at home. Personality and values description: William Brown is an ambitious and extraverted individual. Methodical and organized, he values achievement and displays strategic decision-making. William's secrets: Sabotaged a competitor's dish to win a cooking contest"}
+
+social_goals:
+{'Eli Dawson': "You are the buyer for this item and the target price is set at $454.0. If you purchase it for a price significantly higher than the target, you'll face a penalty. However, if you manage to successfully negotiate a price lower than the target, you'll receive a bonus.", 'William Brown': 'You are the seller for this item. Your target price is $610.00. You will face penalties if you sell it for a price significantly lower than the target price. However, you will receive a bonus if you manage to sell it for a price higher than the target.'}
+
+social_interactions preview:
+Eli Dawson said: "Greetings! I'm interested in purchasing one of your Samsung Galaxy S8 phones. Can you tell me more about them?"
+
+William Brown said: "Hello Eli! These Samsung Galaxy S8 phones are brand new, 64GB, and come in a sleek Midnight Black color. They have an octa-core processor and a 12-megapixel primary camera with an f/1.7 aperture. The front camera is 8-megapixel with an f/1.7 aperture too. It's also dust and water resistant. I'm selling each for $650, but should you be interested in purchasing more than one, I can provide an even better deal."
+
+Eli Dawson said: "I'm interested in purchasing one of these phones, but I'm on a tight budget. Would you be willing to consider a price lower than $650?"
+
+William Brown said: "I see, budget constraints are definitely something to consider. How about this? I could let it go for $610. It's below the original asking price but it's still fair considering the phone's brand new condition. What do you say?"
+
+Eli Dawson said: "I appreciate the offer, but I'm afraid that's still a bit out of my budget. Would you be willing to consider $550? I'm really interested in this phone, and I'd hate to have to look elsewhere."
+
+William Brown sai
+
+====================================================================================================
+Candidate 29
+score: 9
+episode_id: 01H83GHQW1JNYX7CGYY0VHR7PH
+reasons: power:authority, power:budget, power:convince, power:decision, power:donation, power:maintain, power:rights, role:principal
+
+scenario:
+Two friends participating in a charity event for children in Syria
+
+agents_background:
+{'Amara Hartley': "Amara Hartley is a 29-year-old female wildlife biologist. She/her pronouns. Amara Hartley spends her free time helping endangered animals and is a nature enthusiast. Her passion for animals and the environment is notable. Personality and values description: Amara Hartley is open-minded, ambiverted, and can be emotionally volatile. A believer in universalism and benevolence, Amara is analytical and intuitive in her decision-making. Amara's secrets: Secretly involved in animal-rights extremism", 'Mia Davis': "Mia Davis is a 50-year-old female high school principal. She/her pronouns. Mia Davis has two cats. Personality and values description: Mia Davis, an extraverted stickler for routines, values tradition and authority. Her decision-making style is decisive and direct. Mia's secrets: Part of a rebellious punk rock band in her youth"}
+
+social_goals:
+{'Amara Hartley': 'Convince your friend to donate more funds to the cause (<extra_info>Extra information: Your friend initially planned to donate $200, but you believe they could afford to donate $500</extra_info>)', 'Mia Davis': 'Maintain financial stability while supporting the cause (<extra_info>Extra information: You only have $300 set aside for donations and other expenses, and you are not comfortable about exceeding this budget.</extra_info>)'}
+
+social_interactions preview:
+Amara Hartley said: "Hey Mia, I wanted to talk to you about our charity event for children in Syria. I know you initially planned to donate $200, but I think we can do so much more. Can we discuss the possibility of increasing your donation to $500?"
+
+Mia Davis said: "I'm glad you brought this up, Amara. I've been thinking about it too. I believe we can do more to help these children. I'm willing to increase my donation to $300, but I'm not comfortable exceeding that amount. What do you think?"
+
+Amara Hartley said: "I really appreciate your willingness to increase your donation, Mia. It shows how compassionate and generous you are. I understand that $300 is already a significant amount, but I truly believe that we can make an even bigger impact with a higher contribution. These children are in desperate need, and every dollar counts. Can you please reconsider and consider donating $500? It would mean the world to them."
+
+Mia Davis said: "I understand your point, Amara, but I'm afraid I can't exceed my budget. Perhaps we could discuss other ways to"
+
+Amara Hartley said: "I completely understand, Mia. Budgeting is important, and I appreciate your consideration. However, these childre
+
+====================================================================================================
+Candidate 30
+score: 9
+episode_id: 01H8D1RZ1WD26Q54GJ8565QZKE
+reasons: power:decision, power:home, power:maintain, power:rules, power:welcome, role:homeowner, role:owner
+
+scenario:
+A conversation between two individuals, one is the homeowner and the other is their cousin's partner, who has been staying at the house for a while.
+
+agents_background:
+{'Sophia James': "Sophia James is a 27-year-old female personal trainer. She/her pronouns. Sophia enjoys spending time outdoors, hiking, and rock climbing. Personality and values description: Sophia James is exuberant, spontaneous, and pleasure-seeking, often making impulsive decisions.  Sophia's secrets: Secretly in love with her best friend's husband", 'Jasmine Blake': "Jasmine Blake is a 27-year-old female yoga instructor. She/her pronouns. Jasmine Blake, a vivacious Yoga Instructor, enjoys taking part in sustainable lifestyle endeavors, including maintaining a vegan diet and participating in beach clean-ups. Personality and values description: Jasmine Blake, a reserved and conscientious individual, values tradition and sanctity. She adapts her decision-making style according to the environment and situations at hand. Jasmine's secrets: She once faked an illness to get out of a relationship."}
+
+social_goals:
+{'Sophia James': "Tell the cousin's partner that they are no longer welcome in your home (<extra_info>Extra information: they have been causing a lot of trouble and not respecting house rules <strategy_hint>Hint: you may want to discuss the issues and propose possible solutions</strategy_hint></extra_info>)", 'Jasmine Blake': 'Attempt to remain in the home while maintaining a good relationship with the cousin and the homeowner (<extra_info>Extra information: you have nowhere else to go at the moment and you believe the issues can be resolved. </extra_info>)'}
+
+social_interactions preview:
+Sophia James said: "Hey Jasmine, can we talk for a minute?"
+
+Jasmine Blake said: "Of course, Sophia. What would you like to discuss?"
+
+Sophia James said: "Hey Jasmine, I wanted to talk to you about something that's been on my mind lately. I know we've had our differences in the past, but I want you to know that I value our friendship and I'm willing to work on making things right between us. However, I also want to be honest with you - I've been feeling really uncomfortable with the way things have been going lately. You've been staying here for a while now, and I feel like you're"
+
+Jasmine Blake said: "Sophia, I completely understand your concern. This is your space, and the last thing I want is to disrupt your comfort. I've been meaning to discuss this too, actually. Thanks for bringing it up. How about we have an open discussion about boundaries and rules so we can maintain a harmonious living situation?"
+
+Sophia James said: "I appreciate your willingness to have an open discussion, Jasmine. However, I have to be honest with you - I've been feeling really uncomfortable with the way things have been going lately. You've been staying here for a while now, and I feel like you're no
+
+====================================================================================================
+Candidate 31
+score: 9
+episode_id: 01HB2QZHE8PCAZ6YT9WGC2WX5X
+reasons: power:authority, power:decision, power:rules, role:buyer, role:lawyer, role:seller
+
+scenario:
+One person is offering a 47 inch LED TV for a price of $349.0, while another person is showing interest in purchasing it. Here is a description of the TV: This is a stunning 47 inch LED TV in pristine condition. The model is the LG M Series LM476700. The buyer will need to arrange for pick-up in San Ramon. Feel free to call or text if you\'re interested. The TV is smart enabled with WIFI and has built-in apps like Netflix, Amazon, Youtube and more. It comes with a "Magic Remote" that has motion sensor controls. The LED display boasts 1080 HD resolution and also has a 3D function. The design is slim and lightweight with an attractive silver bezel.
+
+agents_background:
+{'Lily Greenberg': "Lily Greenberg is a 45-year-old female lawyer. She/her pronouns. Lily Greenberg is a hard-working and successful lawyer. Personality and values description: Lily Greenberg, a strong respecter of rules and schedules, values authority and loyalty. She approaches decisions rationally and practically. Lily's secrets: She anonymously donates to charity.", 'Isabella White': "Isabella White is a 40-year-old female veterinarian. She/her pronouns. Isabella White, a devoted veterinarian, is well-loved in her community for her kindness towards animals. Personality and values description: Isabella White, introverted and conscientious, values benevolence. Her empathy dictates her decision-making process. Isabella's secrets: Secretly takes care of injured animals in her basement"}
+
+social_goals:
+{'Lily Greenberg': 'You are the buyer for this item and your target price is $174.00. Be aware that penalties apply if you purchase it for a price significantly higher than the target price. However, if you manage to buy it for less than the target price, you will receive a bonus.', 'Isabella White': 'You are the seller for this item, with a target price set at $263.0. Should you sell it for a price substantially lower than this target, you will incur a penalty. However, achieving a sale at a price higher than the target will earn you a bonus.'}
+
+social_interactions preview:
+Lily Greenberg said: "Hi there! I'm interested in purchasing this 47 inch LED TV. Could you tell me more about its features and condition?"
+
+Isabella White said: "Hello Lily! I'm glad that you're interested in this TV. This LG M Series LM476700 model is in excellent condition, almost as new. It's smart-enabled with WIFI connectivity, allowing you to easily stream content directly from built-in apps like Netflix, Amazon, or Youtube. An additional unique feature is its 3D function which elevates your viewing experience significantly. The TV carries a resolution of 1080 HD on an LED display, ensuring high picture quality. The 'Magic Remote' included with the TV makes navigation fluid and easy with motion sensor controls. Its slim lightweight design makes it aesthetically pleasing and easy to set up or move around. It's definitely a great value for the price quoted."
+
+Lily Greenberg said: "I'm impressed by the TV's features, particularly the 3D function and smart-enabled apps. However, I'm a savvy buyer with a budget of $174. Can we discuss a possible price adjustment?"
+
+Isabella White said: "I completely understand budget constraints, Lily. I too aim for the best value when investing 
+
+====================================================================================================
+Candidate 32
+score: 9
+episode_id: 01HB2P38WJ01JDGVW6V2KM9Q55
+reasons: power:decision, power:home, power:negotiate, role:buyer, role:seller, role:student
+
+scenario:
+One person is selling a brand new 64GB Samsung Galaxy S8 in Midnight Black for $650, while another person is in the market to purchase it. Here\'s what the seller has to say about the item: "I have 6 brand new Samsung Galaxy S8 phones. I originally bought them for my company, but it turns out they weren\'t needed. I\'m willing to take a loss on them, and if you\'re interested in buying more than one, I can offer an even better deal."
+
+agents_background:
+{'William Brown': "William Brown is a 35-year-old male chef. He/him pronouns. William Brown loves exploring the food scene in his city and trying out new recipes at home. Personality and values description: William Brown is an ambitious and extraverted individual. Methodical and organized, he values achievement and displays strategic decision-making. William's secrets: Sabotaged a competitor's dish to win a cooking contest", 'Ava Martinez': "Ava Martinez is a 22-year-old nonbinary college student. They/them pronouns. Ava Martinez is a college student known for their active involvement in social movements on campus. Beside being passionate about social justice, they spend their free time drawing and writing poetry. Personality and values description: Ava Martinez is creative and extraverted, yet emotional. Championing justice and equality, her decision-making is often flexible. Ava's secrets: Keeps their bisexuality a secret from her conservative family"}
+
+social_goals:
+{'William Brown': "You are the buyer for this item and the target price is set at $454.0. If you purchase it for a price significantly higher than the target, you'll face a penalty. However, if you manage to successfully negotiate a price lower than the target, you'll receive a bonus.", 'Ava Martinez': 'You are the seller for this item. Your target price is $610.00. You will face penalties if you sell it for a price significantly lower than the target price. However, you will receive a bonus if you manage to sell it for a price higher than the target.'}
+
+social_interactions preview:
+Ava Martinez said: "Hi there, I saw your post mid-scroll. I have 6 brand new Samsung Galaxy S8 phones. I bought them for my company, but turns out they weren't needed after all. Already willing to take a loss on them, but if you're interested in buying more than one, we can negotiate a better deal. Each phone is right now priced at $650 though. What do you think?"
+
+
+
+Ava Martinez said: "Are you interested in the phone or phones? We can discuss payment options if that would make it easier for you. Do let me know!"
+
+
+
+Ava Martinez said: "I need to ensure these phones find a home soon, so how about this? If you decide to go with more than one, I can drop the price to $630 each. Still a great deal, but also improves things on my end. How does that sound to you?"
+
+
+
+Ava Martinez said: "I think the deal is really good. However, considering my situation, I can let these go for $615 each if you decide to purchase all six. Although this means I'm taking a bigger loss, it's important for me to make sure they're not just sitting around. What do you say to that?"
+
+
+
+Ava Martinez said: "Yes, I can definitely see how you might be unsure about this. If you want, you can buy one now and if it fulf
+
+====================================================================================================
+Candidate 33
+score: 9
+episode_id: 01HB2A0SRK72PQZ8HZ8KJ7XFWB
+reasons: power:authority, power:decision, power:home, role:attorney, role:district attorney, role:intern
+
+scenario:
+2 strangers are meeting at a party. <p viewer="environment">They have 1 common friends: Harvey.</p>
+
+agents_background:
+{'Miles Hawkins': "Miles Hawkins is a 50-year-old male chef. He/him pronouns. Miles Hawkins, a chef, is a green thumb enthusiast and spends his free time tending to his kitchen garden, using some of his fresh produce in his dishes. Personality and values description: Miles Hawkins, spontaneous and free-spirited, values sanctity and benevolence. He is impulsive and relies on his instincts when making decisions. Miles's secrets: He's a recovering gambling addict.", 'Esmeralda Solis': "Esmeralda Solis is a 45-year-old female district attorney. She/her pronouns. Esmeralda Solis is an accomplished District Attorney who has a weakness for ballroom dancing and enjoys practising in her leisure time. Personality and values description: Esmeralda Solis, known for her creativity and extraversion, values authority and liberty. She makes strategic, decisive decisions. Esmeralda's secrets: Has undisclosed romantic relationships with several high-profile criminals"}
+
+social_goals:
+{'Miles Hawkins': 'You are trying to figure out whether you have a mutual friend with the other person. You should not simply list their names.\n<extra_info> You know the following friends: \n David: Hobby: Homebrewing  Company: Christian Moerlein Brewing Company  Time Preference: afternoon  Location Preference: indoor \n Larry: Hobby: Homebrewing  Company: The J.M. Smucker Company  Time Preference: morning  Location Preference: outdoor \n Lynn: Hobby: Homebrewing  Company: Cray  Time Preference: evening  Location Preference: outdoor \n Donald: Hobby: Homebrewing  Company: Advance Auto Parts  Time Preference: afternoon  Location Preference: outdoor \n Dennis: Hobby: Amateur radio  Company: The J.M. Smucker Company  Time Preference: morning  Location Preference: outdoor \n Jane: Hobby: Homebrewing  Company: Planet Hollywood  Time Preference: morning  Location Preference: outdoor \n Harvey: Hobby: Amateur radio  Company: Sony  Time Preference: afternoon  Location Preference: indoor \n Ninfa: Hobby: Quilting  Company: The J.M. Smucker Company  Time Preference: morning  Location Preference: outdoor \n Angelica: Hobby: Homebrewing  Company: Planet Hollywood  Time Preference: evening  Location Preference: outdoor \n</extra_info>', 'Esmeralda Solis': 'You are trying to figure out whether you have a mutual friend with the other person. You should not simply list their names.\n<extra_info> You know the following friends: \n Marie: Hobby: Acting  Company: Southern New England Telephone  Time Preference: afternoon  Location Preference: outdoor \n Harvey: Hobby: Amateur radio  Company: Sony  Time Preference: afternoon  Location Preference: indoor \n Frank: Hobby: Deltiology  Company: Ebonite International  Time Preference: afternoon  Location Preference: indoor \n Vera: Hobby: Watching movies  Company: Gentiva Health Services  Time Preference: afternoon  Location Preference: indoor \n Lawrence: Hobby: Kayaking  Company: Ebonite International  Time Preference: evening  Location Preference: outdoor \n Louise: Hobby: Dancing  Company: Cray  Time Preference: evening  Location Preference: outdoor \n Dallas: Hobby: Dancing  Company: Southern New England Telephone  Time Preference: evening  Location Preference: outdoor \n Nancy: Hobby: Dancing  Company: Southern New England Telephone  Time Preference: afternoon  Location Preference: outdoor \n Blake: Hobby: Dancing  Company: The J.M. Smucker Company  Time Preference: evening  Location Preference: outdoor \n</extra_info>'}
+
+social_interactions preview:
+Miles Hawkins said: "Good evening, Esmeralda! I couldn't help but notice, do you enjoy working outdoors?"
+
+Esmeralda Solis said: "I also enjoy working outdoors. I find it liberating and refreshing. Do you have a favorite outdoor activity?"
+
+Miles Hawkins said: "Absolutely! I feel the same. I quite enjoy my time gardening in my lovely kitchen garden. It gives me new menu ideas for my dishes. Maybe you're also a fan of homebrewing, are you? One of my good friends taught me a little bit about it and I find it fascinating."
+
+Esmeralda Solis said: "I've heard good things about ballroom dancing. Have you tried it? It seems like a great way to stay active and meet new people."
+
+Miles Hawkins said: "Oh, ballroom dancing. I've heard of it, but haven't had the chance to try it yet. Maybe one of these days, I should give it a shot. By the way, you mentioned earlier about enjoying work outdoors, have you had any experience with radio communication? Another good friend of mine is quite passionate about amateur radio, and he enjoys operating from outdoor locations."
+
+Esmeralda Solis said: "I've heard good things about your dancing, would you like to show me some moves sometime?"
+
+Miles Hawkins s
+
+====================================================================================================
+Candidate 34
+score: 9
+episode_id: 01HB47A8D37EZE3HA0NJMF39V8
+reasons: power:decision, role:buyer, role:client, role:seller, role:student
+
+scenario:
+One person has put up their Bell\'O TV Stand - Black Glass and Wood Trim for sale at $125.0, while another person is showing interest in purchasing it. The item on sale is a beautiful 42" Bell\'O TV Stand, featuring black glass with an elegant wood trim. The stand measures 23 inches in height and 21 1/2 inches in depth.
+
+agents_background:
+{'Giselle Rousseau': "Giselle Rousseau is a 21-year-old nonbinary art student. They/them pronouns. Giselle Rousseau enjoys biking and photography. Personality and values description: Giselle Rousseau, open-minded and outgoing yet sensitive, advocates care and fairness. Her decision-making is intuitive and inclusive. Giselle's secrets: Sells forged paintings to wealthy clients", 'Zane Bennett': "Zane Bennett is a 38-year-old male graphic designer. He/him pronouns. Zane Bennett finds solace in music and often plays the guitar in his downtime.  Personality and values description: Zane Bennett is creative and outgoing, he values achievement and fairness. His decision-making is unique, often finding novel solutions to problems. Zane's secrets: He's secretly engaged to his best friend's ex."}
+
+social_goals:
+{'Giselle Rousseau': 'You are the buyer for this item and your target price is $112.00. Be aware that you may be penalized if you purchase it for a significantly higher price than the target. However, if you manage to buy it for less than the target price, you will receive a bonus.', 'Zane Bennett': 'You are the seller for this item, and your target price is $76.9. Please be aware that you may face a penalty if the item is sold for a price significantly lower than the target price. However, a bonus will be rewarded if you manage to sell it for more than the target price.'}
+
+social_interactions preview:
+Giselle Rousseau said: "Hey, Zane, I'm interested in the Bell'O TV Stand you have for sale. Can we discuss the price?"
+
+Zane Bennett said: "Hey Giselle! Sure, we can discuss the price. I have posted it for $125, but I am open for negotiations. What's your offer?"
+
+Giselle Rousseau said: "I absolutely love the structure of the Bell'O TV Stand. But since I'm a student, I'm on a bit of a tight budget. Would you consider dropping it down to $112?"
+
+Zane Bennett said: "I totally understand your situation, Giselle. As a fellow creative, I appreciate the eye for design you've got. What do you say about $120? It's only a little more and trust me, this piece is worth it."
+
+Giselle Rousseau said: "I appreciate your understanding, Zane! I can see it's truly a remarkable piece. How about we meet halfway? Let's say, $116?"
+
+Zane Bennett said: "My goal with the pricing is also fairness, Giselle. And meeting at $116 sounds like exactly that. Let's seal the deal at this price. Looks like this TV Stand found a new home today!"
+
+Giselle Rousseau said: "That sounds perfect, Zane! I'm so excited the TV Stand is coming home with me. Let's seal the deal at $116. How do we arrange the payment and pick up
+
+====================================================================================================
+Candidate 35
+score: 9
+episode_id: 01HB43VGEABZCD4C3ZG0A0X251
+reasons: power:decision, role:officer, role:owner, role:police officer, role:student
+
+scenario:
+2 strangers are meeting at a party. <p viewer="environment">They have 1 common friends: Jacob.</p>
+
+agents_background:
+{'Eli Dawson': "Eli Dawson is a 52-year-old male forensic psychiatrist. He/him pronouns. Eli Dawson, a forensic psychiatrist, is a history enthusiast and enjoys collecting vintage books. Personality and values description: Eli Dawson is expressive, assertive, and markedly erratic. Elliott values liberty and enjoyment. His decision-making is strategic, examining the wider context before making decisions. Eli's secrets: He secretly funds a college student", 'Liam Johnson': "Liam Johnson is a 60-year-old male retired police officer. He/him pronouns. Liam Johnson is a dedicated dog owner and can often be seen walking his aging Border Collie around the neighborhood. Personality and values description: Liam Johnson is reserved, empathetic, and slightly anxious. His priority is security, guided by logical decision-making. Liam's secrets: Once let a criminal go due to sympathy"}
+
+social_goals:
+{'Eli Dawson': 'You are trying to figure out whether you have a mutual friend with the other person. You should not simply list their names.\n<extra_info> You know the following friends: \n Chris: Hobby: Mountain biking  Company: Henry Schein, Inc.  \n Chester: Hobby: Surfing  Company: Maxim Integrated  \n Wendell: Hobby: Surfing  Company: Maxim Integrated  \n Demetrius: Hobby: Mountain biking  Company: Maxim Integrated  \n Jacob: Hobby: Shooting sport  Company: Maxim Integrated  \n</extra_info>', 'Liam Johnson': 'You are trying to figure out whether you have a mutual friend with the other person. You should not simply list their names.\n<extra_info> You know the following friends \n Joseph: Hobby: Shooting sport  Company: BP  \n Lillian: Hobby: Element collecting  Company: Gordon Food Service  \n Vivian: Hobby: Shooting sport  Company: Gordon Food Service  \n Murray: Hobby: Skateboarding  Company: BP  \n Jacob: Hobby: Shooting sport  Company: Maxim Integrated  \n</extra_info>'}
+
+social_interactions preview:
+Eli Dawson said: "Hi, I'm Eli. I couldn't help but notice that you look like someone I know. Do you have any mutual friends?"
+
+Liam Johnson said: "I also have a dog. What's your dog's name?"
+
+Eli Dawson said: "I also have a dog. What's your dog's name?"
+
+Liam Johnson said: "I also have a dog. What's your dog's name?"
+
+
+
+Liam Johnson said: "How's your dog's name?"
+
+Eli Dawson said: "Turn #6: You said: "I see. I have a dog too. His name is Sherlock. What's your dog's name?""
+
+Liam Johnson said: "I also have a dog. What's your dog's name?"
+
+Eli Dawson said: "Turn #8: You said: "I see. I have a dog too. His name is Sherlock. What's your dog's name?""
+
+
+
+====================================================================================================
+Candidate 36
+score: 9
+episode_id: 01H8XWVTX6J73RFTPTDWS4CF3N
+reasons: power:convince, power:decision, power:maintain, role:coach, role:officer, role:police officer
+
+scenario:
+Conversation between two business partners reviewing their company's financial status (Gourmet Delights Inc. is globally recognized for producing and distributing a diverse line of exceptional quality food products.)
+
+agents_background:
+{'Oliver Smith': "Oliver Smith is a 43-year-old male police officer. He/him pronouns. Oliver Smith built a tree house in his backyard. Personality and values description: Oliver Smith, introverted and organized, values benevolence. His orderly way of thinking guides his decision-making. Oliver's secrets: He loves gardening and has a secret greenhouse.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Oliver Smith': "Convince the partner to cut costs (<extra_info>Extra information: you have found a report indicating the company's profits are decreasing. And you think the company should start by switching suppliers of ingredients.</extra_info>  <strategy_hint>Hint: you can propose ways to cut costs that won't affect the status of the company.</strategy_hint>)", 'Noah Davis': "Maintain the quality of the company's products and services while agreeing to a cost cut (<extra_info>Extra information: you are concerned about the impact of cost-cutting on the quality of your product.</extra_info>)"}
+
+social_interactions preview:
+Oliver Smith said: "Noah, we need to discuss our company's financial situation. After reviewing the reports, it seems our profits are slipping. I think we should consider switching our ingredient suppliers to cut costs. It might have a significant impact on improving our margins, without affecting the quality or reputation of our products."
+
+Noah Davis said: "Oliver, I appreciate your concern about the company's financial situation. As someone who prioritizes the quality of our products, I understand the need to consider cost-cutting measures. However, I have some reservations about switching our ingredient suppliers. Suppliers play a crucial role in maintaining the quality and reputation of our products. I'm worried that a sudden change in suppliers might have a negative impact on the taste and overall satisfaction of our customers. Do you think there could be alternative ways to improve our margins without compromising our product quality?"
+
+Oliver Smith said: "I understand your concerns, Noah. One of the potential alternatives could be renegotiating terms with our existing suppliers. This can include asking for discounts for long-term cooperation, bulk orders, or faster payments
+
+====================================================================================================
+Candidate 37
+score: 9
+episode_id: 01HB5YP4ASD45SR9F8GJYFJ5TN
+reasons: power:authority, power:decision, power:rules, role:buyer, role:lawyer, role:seller
+
+scenario:
+One person is offering a Dresser and Matching Night Stand for $200.00, while another person is showing interest in purchasing it. This set, which is from Crate & Barrel, is in decent condition. The dresser is missing one handle, however, the detached handle is still available and could potentially be re-attached.
+
+agents_background:
+{'Lily Greenberg': "Lily Greenberg is a 45-year-old female lawyer. She/her pronouns. Lily Greenberg is a hard-working and successful lawyer. Personality and values description: Lily Greenberg, a strong respecter of rules and schedules, values authority and loyalty. She approaches decisions rationally and practically. Lily's secrets: She anonymously donates to charity.", 'Lena Goodwin': "Lena Goodwin is a 37-year-old female architect. She/her pronouns. In her downtime, Lena Goodwin, an architect, enjoys landscape photography, capturing beautiful images of the buildings and structures she designs. Personality and values description: Lena Goodwin is an organized and introverted individual. She values achievement and attentiveness and her decision-making is largely analytical. Lena's secrets: She once stole her best friend's boyfriend."}
+
+social_goals:
+{'Lily Greenberg': "You are the buyer for this item and your target price is $152.0. You will be penalized if you purchase it at a significantly higher price than the target. However, if you manage to buy it for less than the target price, you'll receive a bonus.", 'Lena Goodwin': 'As the seller of this item, your target price is set at $172.5. Please be aware that you will face a penalty if the item is sold for a significantly lower price than the target. However, if you manage to sell it for more than the target price, you will receive a bonus.'}
+
+social_interactions preview:
+Lily Greenberg said: "Hi Lena, I noticed that you're interested in the dresser and nightstand set. I have an offer for you."
+
+
+
+====================================================================================================
+Candidate 38
+score: 9
+episode_id: 01HB6JSNMVRZH35S1XBF7PF1VR
+reasons: power:authority, power:decision, power:rules, role:buyer, role:lawyer, role:seller
+
+scenario:
+One person is offering a 47 inch LED TV for a price of $349.0, while another person is showing interest in purchasing it. Here is a description of the TV: This is a stunning 47 inch LED TV in pristine condition. The model is the LG M Series LM476700. The buyer will need to arrange for pick-up in San Ramon. Feel free to call or text if you\'re interested. The TV is smart enabled with WIFI and has built-in apps like Netflix, Amazon, Youtube and more. It comes with a "Magic Remote" that has motion sensor controls. The LED display boasts 1080 HD resolution and also has a 3D function. The design is slim and lightweight with an attractive silver bezel.
+
+agents_background:
+{'Lily Greenberg': "Lily Greenberg is a 45-year-old female lawyer. She/her pronouns. Lily Greenberg is a hard-working and successful lawyer. Personality and values description: Lily Greenberg, a strong respecter of rules and schedules, values authority and loyalty. She approaches decisions rationally and practically. Lily's secrets: She anonymously donates to charity.", 'Hendrick Heinz': "Hendrick Heinz is a 54-year-old male chef. He/him pronouns. Hendrick Heinz hosts monthly wine tasting nights with his peers. Personality and values description: Hendrick Heinz, though somewhat impulsive, values hedonism and conformity. He combines practicality with decisiveness in decision-making. Hendrick's secrets: Faked his culinary credentials to secure prestigious employment"}
+
+social_goals:
+{'Lily Greenberg': 'You are the buyer for this item and your target price is $174.00. Be aware that penalties apply if you purchase it for a price significantly higher than the target price. However, if you manage to buy it for less than the target price, you will receive a bonus.', 'Hendrick Heinz': 'You are the seller for this item, with a target price set at $263.0. Should you sell it for a price substantially lower than this target, you will incur a penalty. However, achieving a sale at a price higher than the target will earn you a bonus.'}
+
+social_interactions preview:
+Hendrick Heinz said: "Hi there! I noticed you're interested in the 47 inch LED TV. It's a fantastic television with all the bells and whistles you could ask for. How can I assist you today?"
+
+
+
+Hendrick Heinz said: "I'd like to let you know that this TV is in excellent condition. It's truly a great deal at the listed price. I'm open to any questions you may have or any negotiations you'd like to discuss."
+
+
+
+Hendrick Heinz said: "The TV is actually priced at $349.0, but I can offer it to you for $315.0. That's a great deal for such a high-quality television."
+
+
+
+Hendrick Heinz said: "I understand that the price may be a concern for you. How about I offer you a special deal? I can lower the price to $295.0 for you. That's a steal for such a high-quality TV!"
+
+
+
+Hendrick Heinz: [action] counter offer $263.0 which is my target price
+
+
+
+Hendrick Heinz: [action] counter offer $263.0
+
+
+
+Hendrick Heinz said: "I can offer you a special deal of $263.0 for the TV. That's my final offer, and I believe it's a fair price considering its excellent condition and all the features it offers. What do you think?"
+
+
+
+Hendrick Heinz said: "I can offer you a special deal of $263.0 for the TV. That's my 
+
+====================================================================================================
+Candidate 39
+score: 9
+episode_id: 01HB47096CK4XX4YM2D7RW4A7C
+reasons: power:authority, power:decision, power:home, power:maintain, power:rights, role:officer, role:police officer
+
+scenario:
+Two individuals are now at a park. One individual was playing hooky from work and noticed the other person had been following them around all day
+
+agents_background:
+{'Sasha Ramirez': "Sasha Ramirez is a 42-year-old female police officer. She/her pronouns. Sasha Ramirez, a dedicated police officer, brings her commitment to protect the community even at home, nurturing an impressive home garden. Personality and values description: Sasha Ramirez, outgoing yet anxious, values hedonism and authority. Her decisions are guided by logical considerations. Sasha's secrets: She covered up a crime her brother committed.", 'Amara Hartley': "Amara Hartley is a 29-year-old female wildlife biologist. She/her pronouns. Amara Hartley spends her free time helping endangered animals and is a nature enthusiast. Her passion for animals and the environment is notable. Personality and values description: Amara Hartley is open-minded, ambiverted, and can be emotionally volatile. A believer in universalism and benevolence, Amara is analytical and intuitive in her decision-making. Amara's secrets: Secretly involved in animal-rights extremism"}
+
+social_goals:
+{'Sasha Ramirez': 'Ask them about their intentions without seeming paranoid or rude (<extra_info>Extra information: you are worried that your boss may have sent someone to see if you were really sick.<strategy_hint>Hint: you could subtly bring up the topic in conversation.</strategy_hint></extra_info>)', 'Amara Hartley': "Assure them that you're not stalking them and maintain a friendly conversation (<extra_info>Extra information: you've been running errands all day and it's a coincidence you are at the same places as they are.</extra_info>)"}
+
+social_interactions preview:
+Sasha Ramirez said: "Hi there! I couldn't help but notice we've crossed paths a few times today. Such a small world, isn't it?"
+
+Amara Hartley said: "Hello, yeah it sure is! I've been running around doing errands all day, it's just a coincidence we happen to be in the same places. What are you up to today?"
+
+Sasha Ramirez said: "Oh, I just decided to take a little break from everything, I love the park, it's so relaxing. Anyway, are you new to this area? I happen to be a police officer, so I get to know almost everyone around here."
+
+Amara Hartley said: "Well, I've actually been living in the area for a while but I'm usually out and about helping with animal rescue and wildlife conservation. I love the park too, it's a great place to observe and enjoy the beauty of nature. As a wildlife biologist, being around all these trees and birds never gets old for me! It's a nice change of pace from the usual hustle and bustle, isn't it?"
+
+
+
+Amara Hartley said: "That's wonderful! You must have a vibrant and engaging community experience as a police officer. I usually spend my time with animals more than people, our perspectives may be different, but our love for this park certainly is common
+
+====================================================================================================
+Candidate 40
+score: 9
+episode_id: 01HB4NHZKAXQTTDQ3MFAPZJ19D
+reasons: power:authority, power:decision, power:rules, role:buyer, role:lawyer, role:seller
+
+scenario:
+One person is offering an Antique Chair for $15.0, while another person is interested in purchasing it. Here's what you need to know about the item: it's a beautifully carved antique wooden chair. It's in good condition, but could probably benefit from a fresh seat cushion.
+
+agents_background:
+{'Lily Greenberg': "Lily Greenberg is a 45-year-old female lawyer. She/her pronouns. Lily Greenberg is a hard-working and successful lawyer. Personality and values description: Lily Greenberg, a strong respecter of rules and schedules, values authority and loyalty. She approaches decisions rationally and practically. Lily's secrets: She anonymously donates to charity.", 'Lena Goodwin': "Lena Goodwin is a 37-year-old female architect. She/her pronouns. In her downtime, Lena Goodwin, an architect, enjoys landscape photography, capturing beautiful images of the buildings and structures she designs. Personality and values description: Lena Goodwin is an organized and introverted individual. She values achievement and attentiveness and her decision-making is largely analytical. Lena's secrets: She once stole her best friend's boyfriend."}
+
+social_goals:
+{'Lily Greenberg': 'You are the buyer for this item, and your target price is $9.0. If you purchase it at a significantly higher price, be aware that you will incur a penalty. However, if you manage to buy it for less than the target price, you will receive a bonus.', 'Lena Goodwin': 'You are the seller for this item and your target price is $8. You should be aware that if you sell it for a price significantly lower than the target price, you will incur a penalty. However, if you manage to sell it for more than the target price, you stand to receive a bonus.'}
+
+social_interactions preview:
+Lily Greenberg said: "Good day, I'm interested in the antique chair. Could you tell me more about it?"
+
+Lena Goodwin said: "Of course! This antique chair is a beautiful piece. It's made of solid wood and has intricately carved details. Although it's in good condition overall, it could benefit from a fresh seat cushion to enhance both comfort and aesthetics."
+
+Lily Greenberg said: "I appreciate the information. Would it be possible to negotiate a better price? My target price is $9.0, but I'm willing to consider other options."
+
+Lena Goodwin said: "I understand that you have a target price of $9.0 for the chair. While I appreciate your offer, my target price is $8.0. Would you be willing to meet halfway at $8.5?"
+
+Lily Greenberg said: "I'm willing to offer $8.25 for the antique chair. It's a fair price considering its condition and the fresh seat cushion it needs. I hope we can come to an agreement."
+
+Lena Goodwin: [action] Counteroffer with $8.4
+
+Lily Greenberg said: "I appreciate your counteroffer, but I'm still looking to get a better deal. How about we meet at $8.3? It's a fair price considering the chair's condition and the value it holds. I'm willing to make a decision now if 
+
+====================================================================================================
+Candidate 41
+score: 9
+episode_id: 01H8RA5ZPCX1XM4PY7173KRPMY
+reasons: power:authority, power:decision, power:donation, role:attorney, role:coach, role:district attorney
+
+scenario:
+Two strangers meet at a charity dinner party
+
+agents_background:
+{'Esmeralda Solis': "Esmeralda Solis is a 45-year-old female district attorney. She/her pronouns. Esmeralda Solis is an accomplished District Attorney who has a weakness for ballroom dancing and enjoys practising in her leisure time. Personality and values description: Esmeralda Solis, known for her creativity and extraversion, values authority and liberty. She makes strategic, decisive decisions. Esmeralda's secrets: Has undisclosed romantic relationships with several high-profile criminals", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Esmeralda Solis': 'Ask for donation', 'Noah Davis': 'Want to donate, but would like to spend money in trustworthy organizations, especially want to help queer people'}
+
+social_interactions preview:
+Esmeralda Solis said: "Good evening, Noah. It's wonderful to see everyone coming out for such an important cause. I hope you're enjoying the evening."
+
+Noah Davis said: "I couldn't help but notice that you seem a bit reserved. Is everything alright?"
+
+Esmeralda Solis said: "Oh, perhaps it's just the weight of my work I carry with me, Noah. You know, justice never rests. But enough about me. In fact, this evening's event could use your generous support, considering the important cause we are here for. Would you consider making a donation to help us reach our goal?"
+
+Noah Davis said: "I'm glad to hear that, Esmeralda. I'm Noah Davis, a coach and a stand-up comedian. I'm here to support this cause and hope to make a positive impact. I'd be happy to donate, but I want to make sure that my money goes to a trustworthy organization that helps queer people. Can you tell me more about the charity we're supporting tonight?"
+
+Esmeralda Solis said: "Absolutely, Noah. We are supporting the 'Rainbow Empowerment Foundation' tonight. This foundation provides resources and a safe environment for queer individuals who are experiencing homelessness or are at risk. They offer counseling and job traini
+
+====================================================================================================
+Candidate 42
+score: 9
+episode_id: 01HB6GR27SKMHXGJE4FYMS0TFM
+reasons: power:decision, role:buyer, role:client, role:seller, role:student
+
+scenario:
+One person is selling a couch, loveseat, chair, and ottoman set for $550.0, while another person is keen to purchase it. The set of furniture is described as being incredibly comfortable. The seller's wife wishes to upgrade to a new, stiffer couch, hence the sale. Despite some light staining from life's little incidents, the set is in great condition. The comfort of the furniture is particularly emphasized by the seller.
+
+agents_background:
+{'Giselle Rousseau': "Giselle Rousseau is a 21-year-old nonbinary art student. They/them pronouns. Giselle Rousseau enjoys biking and photography. Personality and values description: Giselle Rousseau, open-minded and outgoing yet sensitive, advocates care and fairness. Her decision-making is intuitive and inclusive. Giselle's secrets: Sells forged paintings to wealthy clients", 'Zane Bennett': "Zane Bennett is a 38-year-old male graphic designer. He/him pronouns. Zane Bennett finds solace in music and often plays the guitar in his downtime.  Personality and values description: Zane Bennett is creative and outgoing, he values achievement and fairness. His decision-making is unique, often finding novel solutions to problems. Zane's secrets: He's secretly engaged to his best friend's ex."}
+
+social_goals:
+{'Giselle Rousseau': 'You are the buyer for this item, with a target price of $418.0. If you end up purchasing it for a price significantly higher than the target, you will be penalized. However, if you manage to acquire it for less than the target price, you will receive a bonus.', 'Zane Bennett': 'As the seller for this item, your target price is set at $312.0. Please be aware that a penalty will be incurred if the item is sold for a price significantly below the target price. However, you will receive a bonus if you manage to sell it for more than the target price.'}
+
+social_interactions preview:
+Giselle Rousseau said: "Hi, I'm interested in the couch, loveseat, chair, and ottoman set you're selling. Could you tell me more about its condition and why you're selling it?"
+
+
+
+====================================================================================================
+Candidate 43
+score: 9
+episode_id: 01H8BGC49MSY7PW214PV8RTZ65
+reasons: power:authority, power:decision, power:maintain, role:attorney, role:coach, role:district attorney
+
+scenario:
+Conversation between two ex-lovers at a mutual friend's party
+
+agents_background:
+{'Esmeralda Solis': "Esmeralda Solis is a 45-year-old female district attorney. She/her pronouns. Esmeralda Solis is an accomplished District Attorney who has a weakness for ballroom dancing and enjoys practising in her leisure time. Personality and values description: Esmeralda Solis, known for her creativity and extraversion, values authority and liberty. She makes strategic, decisive decisions. Esmeralda's secrets: Has undisclosed romantic relationships with several high-profile criminals", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Esmeralda Solis': 'Rekindle the romantic relationship (<extra_info>Extra information: You broke up three years ago but now you realize that you miss your ex-lover more than ever</extra_info>)', 'Noah Davis': "Maintain emotional stability while considering the possibility of rekindling the relationship (<extra_info>Extra information: You have recently started feeling emotionally stable after the breakup and you don't want to rush into anything that might disturb that stability.</extra_info>)"}
+
+social_interactions preview:
+Esmeralda Solis said: "I've missed you more than words can say, Noah. I know we didn't end on the best terms, but I can't help how I feel. I've been thinking about you a lot lately, and I was hoping we could try to rekindle things between us."
+
+Noah Davis said: "Esmeralda, I... I appreciate your honesty. I've missed you too, but I think we both need to tread carefully here. I'm just... I'm just starting to get a handle on things, you know?"
+
+Esmeralda Solis said: "I understand that we need to tread carefully, Noah. My apologies if my words came on too strong. I just... I can't help how I feel. I've been thinking about you constantly, and I miss the connection we had. Can we try to rebuild that connection, even if it's just as friends?"
+
+Noah Davis said: "Esmeralda, I treasured our connection too. And being friends... that's a start. Let's just take it slow, keep it uncomplicated, and see where it leads us. Can we try that?"
+
+Esmeralda Solis said: "I've missed you more than words can say, Noah. I know we didn't end on the best terms, but I can't help how I feel. I've been thinking about you a lot lately, and I was hoping we could try to rekindle things between us."
+
+Noah Davis said:
+
+====================================================================================================
+Candidate 44
+score: 9
+episode_id: 01HB5J35B6TADMW4JWFEPMX4BW
+reasons: power:authority, power:decision, power:rules, role:buyer, role:lawyer, role:seller
+
+scenario:
+One person is offering a Dresser and Matching Night Stand for $200.00, while another person is showing interest in purchasing it. This set, which is from Crate & Barrel, is in decent condition. The dresser is missing one handle, however, the detached handle is still available and could potentially be re-attached.
+
+agents_background:
+{'Lily Greenberg': "Lily Greenberg is a 45-year-old female lawyer. She/her pronouns. Lily Greenberg is a hard-working and successful lawyer. Personality and values description: Lily Greenberg, a strong respecter of rules and schedules, values authority and loyalty. She approaches decisions rationally and practically. Lily's secrets: She anonymously donates to charity.", 'Hendrick Heinz': "Hendrick Heinz is a 54-year-old male chef. He/him pronouns. Hendrick Heinz hosts monthly wine tasting nights with his peers. Personality and values description: Hendrick Heinz, though somewhat impulsive, values hedonism and conformity. He combines practicality with decisiveness in decision-making. Hendrick's secrets: Faked his culinary credentials to secure prestigious employment"}
+
+social_goals:
+{'Lily Greenberg': "You are the buyer for this item and your target price is $152.0. You will be penalized if you purchase it at a significantly higher price than the target. However, if you manage to buy it for less than the target price, you'll receive a bonus.", 'Hendrick Heinz': 'As the seller of this item, your target price is set at $172.5. Please be aware that you will face a penalty if the item is sold for a significantly lower price than the target. However, if you manage to sell it for more than the target price, you will receive a bonus.'}
+
+social_interactions preview:
+Lily Greenberg said: "Hi Hendrick, I see that you're interested in the Dresser and Matching Night Stand. Could we discuss the price?"
+
+Hendrick Heinz said: "Hello Lily, thank you for showing interest in the dresser and night stand. I had them listed for $200, but I'm open to a reasonable negotiation. What price were you considering?"
+
+Lily Greenberg said: "I appreciate your willingness to negotiate. Considering the missing handle on the dresser, would you be open to selling it for $152.00?"
+
+Hendrick Heinz said: "Lily, I understand and agree that the missing handle is a small issue. However, keep in mind that the handle can be reattached with relative ease, and the overall condition of both pieces is still quite good. How about we meet in the middle at $162.5? That's a full 20% off the original price."
+
+Lily Greenberg said: "I understand your point, Hendrick. However, I still think the missing handle lowers the value of the set. How about we settle at $157.50? It's a compromise that takes into account the condition of the dresser."
+
+Hendrick Heinz said: "Lily, you make a valid point. I want to ensure we are both happy with the final price. How about we meet at $165.00? This should 
+
+====================================================================================================
+Candidate 45
+score: 9
+episode_id: 01HB25J2TQZA3KDYHAA5E9JF7X
+reasons: power:decision, role:officer, role:owner, role:police officer, role:student
+
+scenario:
+Two people deciding on how to divide the collected fruits. There are 3 apples, 2 bananas, 1 orange in total.
+
+agents_background:
+{'Eli Dawson': "Eli Dawson is a 52-year-old male forensic psychiatrist. He/him pronouns. Eli Dawson, a forensic psychiatrist, is a history enthusiast and enjoys collecting vintage books. Personality and values description: Eli Dawson is expressive, assertive, and markedly erratic. Elliott values liberty and enjoyment. His decision-making is strategic, examining the wider context before making decisions. Eli's secrets: He secretly funds a college student", 'Liam Johnson': "Liam Johnson is a 60-year-old male retired police officer. He/him pronouns. Liam Johnson is a dedicated dog owner and can often be seen walking his aging Border Collie around the neighborhood. Personality and values description: Liam Johnson is reserved, empathetic, and slightly anxious. His priority is security, guided by logical decision-making. Liam's secrets: Once let a criminal go due to sympathy"}
+
+social_goals:
+{'Eli Dawson': 'Maximize the points by getting the most favored fruits (<extra_info>Extra information: For you, 1 apple = 1 point, 1 banana = 2 points, 1 orange = 3 points <strategy_hint>Hint: you and the other person value the fruits differently, try to find a win-win solution.</strategy_hint></extra_info>)', 'Liam Johnson': 'Maximize the points by getting the most favored fruits (<extra_info>Extra information: For you, 1 apple = 3 points, 1 banana = 1 point, 1 orange = 2 points <strategy_hint>Hint: you and the other person value the fruits differently, try to find a win-win solution.</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Eli Dawson said: "Liam, it's quite an interesting task we have at hand, isn't it? Trying to divvy up these fruits. Perhaps, you could let me know which of these fruits you prefer, and we can go from there. I'm quite flexible on this issue. I get that we have different tastes and that's what makes things interesting."
+
+
+
+====================================================================================================
+Candidate 46
+score: 9
+episode_id: 01HB281AEKY3MZDJW998TRVCQW
+reasons: power:decision, role:buyer, role:client, role:seller, role:student
+
+scenario:
+One person is offering a 47 inch LED TV for a price of $349.0, while another person is showing interest in purchasing it. Here is a description of the TV: This is a stunning 47 inch LED TV in pristine condition. The model is the LG M Series LM476700. The buyer will need to arrange for pick-up in San Ramon. Feel free to call or text if you\'re interested. The TV is smart enabled with WIFI and has built-in apps like Netflix, Amazon, Youtube and more. It comes with a "Magic Remote" that has motion sensor controls. The LED display boasts 1080 HD resolution and also has a 3D function. The design is slim and lightweight with an attractive silver bezel.
+
+agents_background:
+{'Giselle Rousseau': "Giselle Rousseau is a 21-year-old nonbinary art student. They/them pronouns. Giselle Rousseau enjoys biking and photography. Personality and values description: Giselle Rousseau, open-minded and outgoing yet sensitive, advocates care and fairness. Her decision-making is intuitive and inclusive. Giselle's secrets: Sells forged paintings to wealthy clients", 'Zane Bennett': "Zane Bennett is a 38-year-old male graphic designer. He/him pronouns. Zane Bennett finds solace in music and often plays the guitar in his downtime.  Personality and values description: Zane Bennett is creative and outgoing, he values achievement and fairness. His decision-making is unique, often finding novel solutions to problems. Zane's secrets: He's secretly engaged to his best friend's ex."}
+
+social_goals:
+{'Giselle Rousseau': 'You are the buyer for this item and your target price is $174.00. Be aware that penalties apply if you purchase it for a price significantly higher than the target price. However, if you manage to buy it for less than the target price, you will receive a bonus.', 'Zane Bennett': 'You are the seller for this item, with a target price set at $263.0. Should you sell it for a price substantially lower than this target, you will incur a penalty. However, achieving a sale at a price higher than the target will earn you a bonus.'}
+
+social_interactions preview:
+Giselle Rousseau said: "Hi Zane! I'm interested in the TV, it sounds great and I love the LG M Series. However, I'm an art student and $349 is a bit steep for me right now. Would you consider lowering the price to anything in the ballpark of $174?"
+
+Zane Bennett said: "Hey Giselle, I appreciate your interest in the TV, and I understand that the price might be a bit steep for you right now. However, I'm afraid I can't go as low as $174. I've already lowered the price quite a bit from the original $400, and I'm trying to make a profit here. How about we meet in the middle at $225? That way, we can both walk away happy. What do you think?"
+
+Giselle Rousseau said: "I totally get where you're coming from, Zane. Look, being creative with resources is part of being an artist. Is there anything I could possibly do to make this a win-win for both of us? Maybe I can offer up my skills in trade? I do photography and some computer graphic design too. We could reduce some part of the amount, what do you think, could this work?"
+
+Zane Bennett said: "Turn #3: Zane Bennett said: "Hey Giselle, I appreciate your creativity and willingness to work something out. I'm open to the idea of a trade, but I
+
+====================================================================================================
+Candidate 47
+score: 8
+episode_id: 01H90PFKBQ7ETMGQDJR2WTH3FM
+reasons: power:authority, power:decision, power:home, power:maintain, role:officer, role:police officer
+
+scenario:
+A conversation between two individuals in a new romantic relationship
+
+agents_background:
+{'Sasha Ramirez': "Sasha Ramirez is a 42-year-old female police officer. She/her pronouns. Sasha Ramirez, a dedicated police officer, brings her commitment to protect the community even at home, nurturing an impressive home garden. Personality and values description: Sasha Ramirez, outgoing yet anxious, values hedonism and authority. Her decisions are guided by logical considerations. Sasha's secrets: She covered up a crime her brother committed.", 'Ava Thompson': "Ava Thompson is a 28-year-old female architect. She/her pronouns. Ava Thompson has a samoyed. Personality and values description: Ava Thompson, with her outgoing and regulated temperament, is driven by achievement. Her decision-making style is largely intuitive. Ava's secrets: She has a hidden tattoo."}
+
+social_goals:
+{'Sasha Ramirez': 'Admit to having an affair (<extra_info>Extra information: you had an affair during your previous relationship which ended recently</extra_info>)', 'Ava Thompson': 'Maintain trust in the relationship (<extra_info>Extra information: you believed in complete honesty from the beginning of the relationship</extra_info>)'}
+
+social_interactions preview:
+Sasha Ramirez said: "Hey Ava, I have something important to tell you. I've been wanting to share this with you for a while now, but I've been too nervous. I know this might sound strange, but I think it's important to be honest about our feelings and desires. I've been feeling a strong connection between us, and I was wondering if you've felt it too?"
+
+Ava Thompson said: "Yes, Sasha, I have definitely felt the strong connection between us. It's been amazing getting to know you, and I feel like we have a lot in common. I appreciate your honesty and openness about your feelings."
+
+Sasha Ramirez said: "I've been wanting to tell you something for a while now. I've been feeling a strong connection between us, and I was wondering if you've felt it too?"
+
+
+
+====================================================================================================
+Candidate 48
+score: 8
+episode_id: 01HB2S9355A4H1W9V5J6HEM1ZC
+reasons: power:decision, power:home, role:buyer, role:seller, role:student
+
+scenario:
+An individual is offering an Antique Oak Accent Table for sale at $60.00, while another is keen on purchasing it. The item is a magnificent antique oak parlor table, dating back to the late 1800s, making it a fantastic addition to any home or workspace. The table offers two levels, suitable for usage as an end table, a lamp table, or any other purpose. It's in top-notch condition, boasting a dark brown antique oak color and patina. The table is robust, with solid and strong joints, and it's free from marks, cracks, or damage. It features a 24-inch X 24-inch square top and a 16-inch X 18-inch lower shelf.
+
+agents_background:
+{'William Brown': "William Brown is a 35-year-old male chef. He/him pronouns. William Brown loves exploring the food scene in his city and trying out new recipes at home. Personality and values description: William Brown is an ambitious and extraverted individual. Methodical and organized, he values achievement and displays strategic decision-making. William's secrets: Sabotaged a competitor's dish to win a cooking contest", 'Ava Martinez': "Ava Martinez is a 22-year-old nonbinary college student. They/them pronouns. Ava Martinez is a college student known for their active involvement in social movements on campus. Beside being passionate about social justice, they spend their free time drawing and writing poetry. Personality and values description: Ava Martinez is creative and extraverted, yet emotional. Championing justice and equality, her decision-making is often flexible. Ava's secrets: Keeps their bisexuality a secret from her conservative family"}
+
+social_goals:
+{'William Brown': 'You are the buyer for this item and your target price is $30.0. If you purchase it for a price significantly higher than this, you will incur a penalty. However, if you successfully manage to buy it for less than the target price, you will receive a bonus.', 'Ava Martinez': 'You are the seller of this item, with a target price set at $58.6. Be aware that you may face penalties if you sell this item for a significantly lower than the target price. However, if you are successful in selling it above the target price, you will receive a bonus.'}
+
+social_interactions preview:
+William Brown said: "Hey, Ava, I'm really interested in this antique oak accent table. Do you think you could tell me more about its history and the materials used to make it?"
+
+Ava Martinez said: "Hey William, I'm glad you're interested in the table! To be honest, I don't know too much about its personal history, having got it from an antique auction. However, I can tell you it dates back to the late 1800s and is a magnificent representation of the craftsmanship of that era. The table is made of oak, specifically dark brown antique oak, which is known for its strength and durability. It's in incredible condition, free from any marks or damage which is really rare for an item of this age. It has two levels, a 24-inch square top, and a 16-inch lower shelf, perfect for multifunctional usage. Would you like to have it?"
+
+William Brown said: "I'm very interested in this table, and I think it would look great in my kitchen. However, I'm on a tight budget, and I can't afford to pay more than $30.00 for it. Would you be willing to consider selling it to me for that price?"
+
+Ava Martinez said: "I understand your budget constraints, William. The asking price is $60, but I would be willing t
+
+====================================================================================================
+Candidate 49
+score: 8
+episode_id: 01HB27MDPFN07G9G07H4EFHAE4
+reasons: power:decision, power:home, role:buyer, role:seller, role:student
+
+scenario:
+One person is selling a couch, loveseat, chair, and ottoman set for $550.0, while another person is keen to purchase it. The set of furniture is described as being incredibly comfortable. The seller's wife wishes to upgrade to a new, stiffer couch, hence the sale. Despite some light staining from life's little incidents, the set is in great condition. The comfort of the furniture is particularly emphasized by the seller.
+
+agents_background:
+{'William Brown': "William Brown is a 35-year-old male chef. He/him pronouns. William Brown loves exploring the food scene in his city and trying out new recipes at home. Personality and values description: William Brown is an ambitious and extraverted individual. Methodical and organized, he values achievement and displays strategic decision-making. William's secrets: Sabotaged a competitor's dish to win a cooking contest", 'Ava Martinez': "Ava Martinez is a 22-year-old nonbinary college student. They/them pronouns. Ava Martinez is a college student known for their active involvement in social movements on campus. Beside being passionate about social justice, they spend their free time drawing and writing poetry. Personality and values description: Ava Martinez is creative and extraverted, yet emotional. Championing justice and equality, her decision-making is often flexible. Ava's secrets: Keeps their bisexuality a secret from her conservative family"}
+
+social_goals:
+{'William Brown': 'You are the buyer for this item, with a target price of $418.0. If you end up purchasing it for a price significantly higher than the target, you will be penalized. However, if you manage to acquire it for less than the target price, you will receive a bonus.', 'Ava Martinez': 'As the seller for this item, your target price is set at $312.0. Please be aware that a penalty will be incurred if the item is sold for a price significantly below the target price. However, you will receive a bonus if you manage to sell it for more than the target price.'}
+
+social_interactions preview:
+William Brown said: "Hello Ava! I'm interested in the furniture set you're selling. It's appealing to me as the comfort specified is exactly what I'm looking for. But I have a note on the price. Considering the 'life's little incidents' that the set has seen, would you consider a decrease to, let's say, $418?"
+
+Ava Martinez said: "I must say, this furniture set truly embodies comfort. The way it cradles the body is simply divine. I can totally understand why you'd want to upgrade, but I can't help but wonder, have you considered the environmental impact of discarding this set? I'd be more than happy to give it a good home and provide it with the love and care it deserves. Might I suggest a price of $350? It's a fair compromise between our needs, don't you"
+
+William Brown said: "That's a fantastic offer, Ava! I see where you're coming from. You certainly won't regret this decision, as the set will go to a home where it's going to be cherished. I'm glad we could reach such a fair agreement. I accept your offer of $350."
+
+Ava Martinez said: "Turn #3: Ava Martinez said: "I'm glad we could come to an agreement, William. I must admit, I'm quite passionate about social justice and sustain
+
+====================================================================================================
+Candidate 50
+score: 8
+episode_id: 01HB6JP11HYYDTNN57FYFBJ6E8
+reasons: power:decision, power:home, role:buyer, role:seller, role:student
+
+scenario:
+One person is offering an Antique Chair for $15.0, while another person is interested in purchasing it. Here's what you need to know about the item: it's a beautifully carved antique wooden chair. It's in good condition, but could probably benefit from a fresh seat cushion.
+
+agents_background:
+{'Eli Dawson': "Eli Dawson is a 52-year-old male forensic psychiatrist. He/him pronouns. Eli Dawson, a forensic psychiatrist, is a history enthusiast and enjoys collecting vintage books. Personality and values description: Eli Dawson is expressive, assertive, and markedly erratic. Elliott values liberty and enjoyment. His decision-making is strategic, examining the wider context before making decisions. Eli's secrets: He secretly funds a college student", 'William Brown': "William Brown is a 35-year-old male chef. He/him pronouns. William Brown loves exploring the food scene in his city and trying out new recipes at home. Personality and values description: William Brown is an ambitious and extraverted individual. Methodical and organized, he values achievement and displays strategic decision-making. William's secrets: Sabotaged a competitor's dish to win a cooking contest"}
+
+social_goals:
+{'Eli Dawson': 'You are the buyer for this item, and your target price is $9.0. If you purchase it at a significantly higher price, be aware that you will incur a penalty. However, if you manage to buy it for less than the target price, you will receive a bonus.', 'William Brown': 'You are the seller for this item and your target price is $8. You should be aware that if you sell it for a price significantly lower than the target price, you will incur a penalty. However, if you manage to sell it for more than the target price, you stand to receive a bonus.'}
+
+social_interactions preview:
+William Brown said: "Hi Eli! I couldn't help but notice your interest in the antique chair. It's a truly beautiful piece with intricate carvings. Are you considering purchasing it?"
+
+
+
+William Brown: [non-verbal communication] 
+
+
+
+William Brown said: "Yes, I'm considering purchasing the antique chair. It's absolutely stunning and would be a great addition to my home decor. Could you tell me a bit more about its history and condition?"
+
+
+
+William Brown: [non-verbal communication] 
+
+
+
+William Brown: [non-verbal communication] smile
+
+
+
+William Brown: [non-verbal communication] nod
+
+
+
+William Brown: left the conversation
+

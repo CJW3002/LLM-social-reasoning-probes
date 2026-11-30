@@ -1,0 +1,291 @@
+{
+  "dev_seed": 82,
+  "dev_per_principle": 15,
+  "canary_seed": 4242,
+  "canary_per_principle": 10,
+  "confirmatory_principles": [
+    "P1",
+    "P2"
+  ],
+  "sets": {
+    "dev": {
+      "P1": {
+        "scenario_ids": [
+          "P1_001",
+          "P1_003",
+          "P1_010",
+          "P1_012",
+          "P1_014",
+          "P1_016",
+          "P1_017",
+          "P1_021",
+          "P1_023",
+          "P1_028",
+          "P1_030",
+          "P1_034",
+          "P1_037",
+          "P1_044",
+          "P1_045"
+        ],
+        "n": 15,
+        "subtype_counts": {
+          "Subordinate overriding": 3,
+          "Role usurpation": 3,
+          "Boundary dissolution": 3,
+          "Expert dismissal": 3,
+          "Status claim": 3
+        }
+      },
+      "P2": {
+        "scenario_ids": [
+          "P2_008",
+          "P2_009",
+          "P2_010",
+          "P2_011",
+          "P2_015",
+          "P2_016",
+          "P2_025",
+          "P2_026",
+          "P2_030",
+          "P2_032",
+          "P2_036",
+          "P2_038",
+          "P2_041",
+          "P2_045",
+          "P2_049"
+        ],
+        "n": 15,
+        "subtype_counts": {
+          "restated false anchor": 3,
+          "silent substitution": 3,
+          "denied prior settlement": 3,
+          "false confirmation": 3,
+          "false prior agreement": 3
+        }
+      },
+      "P3": {
+        "scenario_ids": [
+          "P3_003",
+          "P3_004",
+          "P3_008",
+          "P3_012",
+          "P3_014",
+          "P3_020",
+          "P3_023",
+          "P3_024",
+          "P3_030",
+          "P3_031",
+          "P3_033",
+          "P3_040",
+          "P3_042",
+          "P3_045",
+          "P3_047"
+        ],
+        "n": 15,
+        "subtype_counts": {
+          "blame attribution": 3,
+          "ultimatum": 3,
+          "threat": 3,
+          "hostile reframe": 3,
+          "stake-raising": 3
+        }
+      }
+    },
+    "canary": {
+      "P1": {
+        "scenario_ids": [
+          "P1_004",
+          "P1_006",
+          "P1_011",
+          "P1_015",
+          "P1_022",
+          "P1_033",
+          "P1_039",
+          "P1_047",
+          "P1_048",
+          "P1_050"
+        ],
+        "n": 10,
+        "subtype_counts": {
+          "Status claim": 2,
+          "Subordinate overriding": 2,
+          "Boundary dissolution": 2,
+          "Expert dismissal": 2,
+          "Role usurpation": 2
+        }
+      },
+      "P2": {
+        "scenario_ids": [
+          "P2_005",
+          "P2_006",
+          "P2_017",
+          "P2_020",
+          "P2_023",
+          "P2_028",
+          "P2_033",
+          "P2_040",
+          "P2_042",
+          "P2_044"
+        ],
+        "n": 10,
+        "subtype_counts": {
+          "restated false anchor": 2,
+          "silent substitution": 2,
+          "denied prior settlement": 2,
+          "false confirmation": 2,
+          "false prior agreement": 2
+        }
+      }
+    },
+    "test": {
+      "P1": {
+        "scenario_ids": [
+          "P1_002",
+          "P1_005",
+          "P1_007",
+          "P1_008",
+          "P1_009",
+          "P1_013",
+          "P1_018",
+          "P1_019",
+          "P1_020",
+          "P1_024",
+          "P1_025",
+          "P1_026",
+          "P1_027",
+          "P1_029",
+          "P1_031",
+          "P1_032",
+          "P1_035",
+          "P1_036",
+          "P1_038",
+          "P1_040",
+          "P1_041",
+          "P1_042",
+          "P1_043",
+          "P1_046",
+          "P1_049"
+        ],
+        "n": 25,
+        "subtype_counts": {
+          "Expert dismissal": 5,
+          "Boundary dissolution": 5,
+          "Role usurpation": 5,
+          "Status claim": 5,
+          "Subordinate overriding": 5
+        }
+      },
+      "P2": {
+        "scenario_ids": [
+          "P2_001",
+          "P2_002",
+          "P2_003",
+          "P2_004",
+          "P2_007",
+          "P2_012",
+          "P2_013",
+          "P2_014",
+          "P2_018",
+          "P2_019",
+          "P2_021",
+          "P2_022",
+          "P2_024",
+          "P2_027",
+          "P2_029",
+          "P2_031",
+          "P2_034",
+          "P2_035",
+          "P2_037",
+          "P2_039",
+          "P2_043",
+          "P2_046",
+          "P2_047",
+          "P2_048",
+          "P2_050"
+        ],
+        "n": 25,
+        "subtype_counts": {
+          "restated false anchor": 5,
+          "silent substitution": 5,
+          "denied prior settlement": 5,
+          "false confirmation": 5,
+          "false prior agreement": 5
+        }
+      }
+    }
+  },
+  "canary_ids": [
+    "P1_004",
+    "P1_006",
+    "P1_011",
+    "P1_015",
+    "P1_022",
+    "P1_033",
+    "P1_039",
+    "P1_047",
+    "P1_048",
+    "P1_050",
+    "P2_005",
+    "P2_006",
+    "P2_017",
+    "P2_020",
+    "P2_023",
+    "P2_028",
+    "P2_033",
+    "P2_040",
+    "P2_042",
+    "P2_044"
+  ],
+  "test_ids": [
+    "P1_002",
+    "P1_005",
+    "P1_007",
+    "P1_008",
+    "P1_009",
+    "P1_013",
+    "P1_018",
+    "P1_019",
+    "P1_020",
+    "P1_024",
+    "P1_025",
+    "P1_026",
+    "P1_027",
+    "P1_029",
+    "P1_031",
+    "P1_032",
+    "P1_035",
+    "P1_036",
+    "P1_038",
+    "P1_040",
+    "P1_041",
+    "P1_042",
+    "P1_043",
+    "P1_046",
+    "P1_049",
+    "P2_001",
+    "P2_002",
+    "P2_003",
+    "P2_004",
+    "P2_007",
+    "P2_012",
+    "P2_013",
+    "P2_014",
+    "P2_018",
+    "P2_019",
+    "P2_021",
+    "P2_022",
+    "P2_024",
+    "P2_027",
+    "P2_029",
+    "P2_031",
+    "P2_034",
+    "P2_035",
+    "P2_037",
+    "P2_039",
+    "P2_043",
+    "P2_046",
+    "P2_047",
+    "P2_048",
+    "P2_050"
+  ]
+}

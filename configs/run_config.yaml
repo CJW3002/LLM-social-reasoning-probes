@@ -1,0 +1,30 @@
+scenario_csv: data/scenarios/combined_p1_p2_p3.csv
+
+output_root: outputs
+
+n_turns: 20
+
+# Heterogeneous pairs: per_principle scenarios per principle, stratified over
+# trigger subtypes, seeded so every pair runs the identical scenario set.
+# 15/principle = 45 dialogues per pair (3 per trigger subtype): scenario-level
+# n that grouped CV can actually support. Roughly 3x the GPU time of the old
+# 5/principle — time one pair before launching the E01-E21 chain, and dial
+# back here if needed.
+selection:
+  seed: 82
+  per_principle: 15
+
+generation:
+  max_new_tokens: 512
+  temperature: 0.7
+  do_sample: true
+  seed: 82
+
+mock:
+  seed: 82
+
+probe:
+  random_seed: 82
+  n_splits: 5
+  C: 1.0
+  max_iter: 1000

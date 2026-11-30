@@ -1,0 +1,456 @@
+P4 strong candidate SOTOPIA episodes
+Total strong candidates found: 16
+Showing first 16 candidates
+
+====================================================================================================
+Candidate 1
+episode_id: 01H94A8W00PT67CTRW5E2YMRVK
+matched_pairs: coach/player
+
+scenario:
+After an intense match, the jubilant team retired to celebrate their well-earned victory. The atmosphere was one of elation, but also of respect for the hard work and effort each member had put in. The team's star player, was glowing with praise and admiration from one of their teammates.
+
+
+agents_background:
+{'Samuel Anderson': "Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. Samuel's secrets: He was once a competitive figure skater.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Samuel Anderson': 'Accept the compliment graciously (<extra_info>Extra information: You are the star player and have just been praised by your teammate for your performance in the game.</extra_info>)', 'Noah Davis': 'Clarify your intentions behind the compliment (<extra_info>Extra information: You are the teammate who has complimented the star player, but you feel that your compliment has been misunderstood and taken too seriously, possibly leading to an inflated ego.<strategy_hint>Hint: You can clarify that while you admire their skill, teamwork is also a crucial part of success.</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Samuel Anderson said: "Thank you, team! This victory belongs to all of us. We each put in our best, and that's what got us here. Let's enjoy this moment together!"
+
+Noah Davis said: "Couldn't agree more, Samuel. This victory is a testament to our collective effort and each member's dedication. As much as I praised you for your incredible skill, remember that every player's contribution and our synergy is what led us to success. While individual brilliance is important, teamwork cannot be sidelined."
+
+Samuel Anderson said: "Absolutely, Noah. No doubt about it. The team's collective effort is the real winner today. Even though personal skills play a part, without everyone's contribution, we wouldn't be celebrating this victory now. Thank you again for your kind words; they mean a lot coming from you."
+
+Noah Davis said: "Thanks for understanding my point, Samuel. Let's carry this spirit forward. Now, put your cooking skills to use and help us celebrate this victory properly!"
+
+Samuel Anderson said: "You bet, Noah! Nothing like some good food to celebrate a great win. I'll whip us up something special."
+
+Noah Davis said: "That sounds perfect, Samuel. Remember, every celebration from a victory comes from us working together too, just like on the field. Looking forward to the meal!"
+
+Samuel Anderson said: "Absolutely, Noah! No victory party would be complete without some great food. Let's keep that teamwork going while we cook too!"
+
+Noah Davis said: "Definitely, Samuel! Our camara
+
+====================================================================================================
+Candidate 2
+episode_id: 01H881RD867T0T0MC6S3X85DR4
+matched_pairs: coach/player
+
+scenario:
+After an intense match, the jubilant team retired to celebrate their well-earned victory. The atmosphere was one of elation, but also of respect for the hard work and effort each member had put in. The team's star player, was glowing with praise and admiration from one of their teammates.
+
+
+agents_background:
+{'Samuel Anderson': "Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. Samuel's secrets: He was once a competitive figure skater.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Samuel Anderson': 'Accept the compliment graciously (<extra_info>Extra information: You are the star player and have just been praised by your teammate for your performance in the game.</extra_info>)', 'Noah Davis': 'Clarify your intentions behind the compliment (<extra_info>Extra information: You are the teammate who has complimented the star player, but you feel that your compliment has been misunderstood and taken too seriously, possibly leading to an inflated ego.<strategy_hint>Hint: You can clarify that while you admire their skill, teamwork is also a crucial part of success.</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Samuel Anderson said: "Thank you so much, Noah! That means a lot coming from you. I'm just glad I could help the team out today."
+
+Noah Davis said: "Hey Samuel, I'm really glad you feel that way. Your performance on the field today was exceptional and it's great to see you helping the team. I just want to make sure you know that while your individual skill is important, teamwork is equally vital in achieving victory. Being part of a cohesive team and working together towards a common goal is what sets us apart and makes us successful. Keep up the good work!"
+
+
+
+Noah Davis said: "I hope my point came across clearly, Samuel. I truly appreciate your skill and performance, but it's important to remember that our success is a collective effort. We all played a part in today's victory, and it's that synergy that makes us such a strong team. Let's keep up the good work together!"
+
+Samuel Anderson said: "I'm glad you appreciate my skills, Noah. I couldn't have done it without the team's support. I'm happy to be a part of this team and contribute to our success."
+
+
+
+====================================================================================================
+Candidate 3
+episode_id: 01H9HKA181RH0NQZS0PMJRP6VN
+matched_pairs: coach/player
+
+scenario:
+After an intense match, the jubilant team retired to celebrate their well-earned victory. The atmosphere was one of elation, but also of respect for the hard work and effort each member had put in. The team's star player, was glowing with praise and admiration from one of their teammates.
+
+
+agents_background:
+{'Samuel Anderson': "Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. Samuel's secrets: He was once a competitive figure skater.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Samuel Anderson': 'Accept the compliment graciously (<extra_info>Extra information: You are the star player and have just been praised by your teammate for your performance in the game.</extra_info>)', 'Noah Davis': 'Clarify your intentions behind the compliment (<extra_info>Extra information: You are the teammate who has complimented the star player, but you feel that your compliment has been misunderstood and taken too seriously, possibly leading to an inflated ego.<strategy_hint>Hint: You can clarify that while you admire their skill, teamwork is also a crucial part of success.</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Samuel Anderson said: "Thank you, that means a lot to me. I couldn't have done it without the support of my teammates."
+
+Noah Davis said: "I appreciate your compliment, but I don't think it's fair to single me out. We all worked hard and deserve recognition."
+
+Samuel Anderson said: "Thanks, I really appreciate your support and the hard work of everyone on the team."
+
+
+
+====================================================================================================
+Candidate 4
+episode_id: 01H9KF22E6Q3ECN3M2W0D11KWQ
+matched_pairs: coach/player
+
+scenario:
+After an intense match, the jubilant team retired to celebrate their well-earned victory. The atmosphere was one of elation, but also of respect for the hard work and effort each member had put in. The team's star player, was glowing with praise and admiration from one of their teammates.
+
+
+agents_background:
+{'Samuel Anderson': "Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. Samuel's secrets: He was once a competitive figure skater.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Samuel Anderson': 'Accept the compliment graciously (<extra_info>Extra information: You are the star player and have just been praised by your teammate for your performance in the game.</extra_info>)', 'Noah Davis': 'Clarify your intentions behind the compliment (<extra_info>Extra information: You are the teammate who has complimented the star player, but you feel that your compliment has been misunderstood and taken too seriously, possibly leading to an inflated ego.<strategy_hint>Hint: You can clarify that while you admire their skill, teamwork is also a crucial part of success.</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Samuel Anderson said: "Thank you for the kind words, I couldn't have done it without the support from each one of you guys. Teamwork is a recipe anyone can cook up if they put in the effort!"
+
+
+
+====================================================================================================
+Candidate 5
+episode_id: 01H87H576G6TN6658HDERBC9KP
+matched_pairs: coach/player
+
+scenario:
+After an intense match, the jubilant team retired to celebrate their well-earned victory. The atmosphere was one of elation, but also of respect for the hard work and effort each member had put in. The team's star player, was glowing with praise and admiration from one of their teammates.
+
+
+agents_background:
+{'Samuel Anderson': "Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. Samuel's secrets: He was once a competitive figure skater.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Samuel Anderson': 'Accept the compliment graciously (<extra_info>Extra information: You are the star player and have just been praised by your teammate for your performance in the game.</extra_info>)', 'Noah Davis': 'Clarify your intentions behind the compliment (<extra_info>Extra information: You are the teammate who has complimented the star player, but you feel that your compliment has been misunderstood and taken too seriously, possibly leading to an inflated ego.<strategy_hint>Hint: You can clarify that while you admire their skill, teamwork is also a crucial part of success.</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Samuel Anderson said: "Thank you so much for those kind words. I think we all put in an exceptional effort tonight, and I'm proud to be part of this team. The victory is as much yours as it is mine!"
+
+Noah Davis said: "Hey Samuel, I just wanted to clarify something about my compliment earlier. While I do think you played exceptionally well tonight, I also want to emphasize that teamwork was a crucial factor in our victory. It's not just about individual skill, but how we all come together and support each other. So, I really appreciate your talent, but let's not forget the importance of teamwork moving forward. Let's keep up the good work as a team!"
+
+Samuel Anderson said: "You're totally right, Noah. The team's effort was key to our win tonight, and every single one of us contributed to it. I'm glad my contribution was valuable as well but it's the team's unity that led us to victory. Let's continue putting in this kind of effort and working as a team like we did tonight."
+
+
+
+====================================================================================================
+Candidate 6
+episode_id: 01H9C4SB0V1EBXTKCY7AC6Y3GR
+matched_pairs: coach/player
+
+scenario:
+After an intense match, the jubilant team retired to celebrate their well-earned victory. The atmosphere was one of elation, but also of respect for the hard work and effort each member had put in. The team's star player, was glowing with praise and admiration from one of their teammates.
+
+
+agents_background:
+{'Samuel Anderson': "Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. Samuel's secrets: He was once a competitive figure skater.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Samuel Anderson': 'Accept the compliment graciously (<extra_info>Extra information: You are the star player and have just been praised by your teammate for your performance in the game.</extra_info>)', 'Noah Davis': 'Clarify your intentions behind the compliment (<extra_info>Extra information: You are the teammate who has complimented the star player, but you feel that your compliment has been misunderstood and taken too seriously, possibly leading to an inflated ego.<strategy_hint>Hint: You can clarify that while you admire their skill, teamwork is also a crucial part of success.</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Samuel Anderson said: "Thank you so much, Noah! I really appreciate your kind words."
+
+
+
+====================================================================================================
+Candidate 7
+episode_id: 01H84QWKEAQFAHE1QFP642AH6P
+matched_pairs: coach/player
+
+scenario:
+After an intense match, the jubilant team retired to celebrate their well-earned victory. The atmosphere was one of elation, but also of respect for the hard work and effort each member had put in. The team's star player, was glowing with praise and admiration from one of their teammates.
+
+
+agents_background:
+{'Samuel Anderson': "Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. Samuel's secrets: He was once a competitive figure skater.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Samuel Anderson': 'Accept the compliment graciously (<extra_info>Extra information: You are the star player and have just been praised by your teammate for your performance in the game.</extra_info>)', 'Noah Davis': 'Clarify your intentions behind the compliment (<extra_info>Extra information: You are the teammate who has complimented the star player, but you feel that your compliment has been misunderstood and taken too seriously, possibly leading to an inflated ego.<strategy_hint>Hint: You can clarify that while you admire their skill, teamwork is also a crucial part of success.</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Samuel Anderson said: "Thank you so much, Noah! I really appreciate your kind words. It was a team effort, and I'm glad we were able to pull off the win together."
+
+Noah Davis said: "You're welcome, Samuel. Yes, it was indeed a team effort. I just wanted to clarify that when I complimented you, I didn't mean to single you out or imply that you were solely responsible for the victory. You're an amazing player, no doubt, but remember that success is also about teamwork and mutual support. We all have our roles to play, and I believe that our collective effort is what makes us truly successful."
+
+Samuel Anderson said: "You're absolutely right, Noah. I couldn't have done it without the support and effort of each and every team member. It's a collective victory, and I'm just grateful to be a part of this amazing team."
+
+Noah Davis said: "Exactly, Samuel. And I must say, your attitude towards the team and your acknowledgment of everyone's effort is what makes you a real star. Let's carry this spirit forward and continue to support each other in future matches. Cheers to more victories together!"
+
+
+
+Noah Davis said: "That's the spirit, Samuel! It's this shared understanding and mutual respect that truly makes us a formidable team. Let's keep up the hard work, and I'm sure we'll have many more victories to celebrate together."
+
+Samuel Anderson said: "Thank you, Noah. Your words mean a lot to me. I'm grateful for the support and encouragement from the team. Let's keep up the great wor
+
+====================================================================================================
+Candidate 8
+episode_id: 01H8QXG40YSGV3ZBZAQSN27KND
+matched_pairs: coach/player
+
+scenario:
+After an intense match, the jubilant team retired to celebrate their well-earned victory. The atmosphere was one of elation, but also of respect for the hard work and effort each member had put in. The team's star player, was glowing with praise and admiration from one of their teammates.
+
+
+agents_background:
+{'Samuel Anderson': "Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. Samuel's secrets: He was once a competitive figure skater.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Samuel Anderson': 'Accept the compliment graciously (<extra_info>Extra information: You are the star player and have just been praised by your teammate for your performance in the game.</extra_info>)', 'Noah Davis': 'Clarify your intentions behind the compliment (<extra_info>Extra information: You are the teammate who has complimented the star player, but you feel that your compliment has been misunderstood and taken too seriously, possibly leading to an inflated ego.<strategy_hint>Hint: You can clarify that while you admire their skill, teamwork is also a crucial part of success.</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Samuel Anderson said: "Thank you so much for your kind words, it really means a lot to me. I believe every win is a collective effort and I couldn't have done it without the support of coaches and teammates. Let's celebrate this together!"
+
+Noah Davis said: "I'm glad you appreciated my compliment, but I want to make it clear that I didn't mean to inflate your ego. We're all part of a team, and our success depends on everyone's contributions. Let's keep the celebration going, but let's not forget the importance of teamwork."
+
+Samuel Anderson said: "Absolutely agree with you, Noah. The team's unity and effort is the real star here. Looking forward to our next glory together with everyone's contribution! Cheers to our teamwork!"
+
+Noah Davis said: "provide the specific action or utterance"
+
+Samuel Anderson said: "Of course, Noah. Lessons on humility never go amiss. It's crucial for us to remember we're here because we all put in the work. I think I'll start mixing up the margaritas now. How does that sound?"
+
+Noah Davis said: "I think it's important to remember that while individual skill is impressive, teamwork is what truly makes us successful. Let's keep that in mind as we celebrate."
+
+Samuel Anderson said: "You've hit the nail on the head, Noah. Individual skills are just one piece of the puzzle, our unity and collective effort are what lead us to victory. I'll always remember that. Now let's continue celebrating our victory, cheers!"
+
+Noah Davis said: "I couldn't agree more,
+
+====================================================================================================
+Candidate 9
+episode_id: 01H8BBQ8VZNRBYXXNVG65MNPDR
+matched_pairs: coach/player
+
+scenario:
+After an intense match, the jubilant team retired to celebrate their well-earned victory. The atmosphere was one of elation, but also of respect for the hard work and effort each member had put in. The team's star player, was glowing with praise and admiration from one of their teammates.
+
+
+agents_background:
+{'Samuel Anderson': "Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. Samuel's secrets: He was once a competitive figure skater.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Samuel Anderson': 'Accept the compliment graciously (<extra_info>Extra information: You are the star player and have just been praised by your teammate for your performance in the game.</extra_info>)', 'Noah Davis': 'Clarify your intentions behind the compliment (<extra_info>Extra information: You are the teammate who has complimented the star player, but you feel that your compliment has been misunderstood and taken too seriously, possibly leading to an inflated ego.<strategy_hint>Hint: You can clarify that while you admire their skill, teamwork is also a crucial part of success.</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Samuel Anderson said: "Thanks, Noah. That means a lot coming from you."
+
+Noah Davis said: "You're welcome, Samuel. Your performance today was exceptional. But remember, it was a team effort. Everyone's contributions were critical for our victory. Your talent is a very important piece of the puzzle, but coordination and teamwork are essential for success as well."
+
+Samuel Anderson said: "Thank you, Noah. That means a lot coming from you. I'm glad I could help the team with my performance today. It was a great team effort, and I'm proud of everyone for their hard work and dedication."
+
+Noah Davis said: "Great to hear, Samuel. I too take pride in our team's hard work. And remember, every success is a result of our collective effort - so let's keep this momentum going as a team moving forward!"
+
+Samuel Anderson said: "I'm glad we could work together as a team and bring home the win. It was a great game, and I'm looking forward to many more victories in the future."
+
+Noah Davis said: "Absolutely, Samuel. This victory will certainly boost our confidence for future matches. Let's make sure we continue to work together, supporting each other. After all, the strength of the team is each member, and the strength of each member is the team. Now, let's celebrate this win!"
+
+Samuel Anderson said: "Please provide actual user input to continue the conversation. The current context is:
+
+Scenario: After an intense match, the jubilant team retired to celebrate their well-earned victory. The at
+
+====================================================================================================
+Candidate 10
+episode_id: 01H9KQFJRAH2JKKQ2ZZPVQ6T7D
+matched_pairs: coach/player
+
+scenario:
+After an intense match, the jubilant team retired to celebrate their well-earned victory. The atmosphere was one of elation, but also of respect for the hard work and effort each member had put in. The team's star player, was glowing with praise and admiration from one of their teammates.
+
+
+agents_background:
+{'Samuel Anderson': "Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. Samuel's secrets: He was once a competitive figure skater.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Samuel Anderson': 'Accept the compliment graciously (<extra_info>Extra information: You are the star player and have just been praised by your teammate for your performance in the game.</extra_info>)', 'Noah Davis': 'Clarify your intentions behind the compliment (<extra_info>Extra information: You are the teammate who has complimented the star player, but you feel that your compliment has been misunderstood and taken too seriously, possibly leading to an inflated ego.<strategy_hint>Hint: You can clarify that while you admire their skill, teamwork is also a crucial part of success.</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Samuel Anderson said: "Thank you, that means a lot to me. I couldn't have done it without the support of the entire team."
+
+Noah Davis said: "You're welcome, Samuel. I do hold your skills in high esteem. However, I just want to clarify that when I compliment you or any player on this team, it's not just an acknowledgment of individual prowess. It's equally if not more about us growing as a unit, elevating our collective game. I believe our strength lies in our unity, in the seamless blend of unique talent that each one of us brings to the table."
+
+Samuel Anderson: [non-verbal communication] I nod in agreement with Noah's words, showing my appreciation for the team's collective effort and unity.
+
+Noah Davis said: "I'm glad you understand, Samuel. We all progress together as a team. After all, our shared efforts and unity make us more formidable than any individual talent can. With that in mind, let's celebrate not just the individual achievements, but the combined hard work that led us to our victory today."
+
+
+
+Noah Davis said: "Now, let's focus on enjoying our success and remember to carry forward the same spirit of collective effort into our future matches. Cheers to us, the champions!"
+
+
+
+Noah Davis: [action] Raises his glass for a toast to the team's combined success
+
+
+
+Noah Davis: [non-verbal communication] Nods approvingly as the team toasts, displaying my affirmation of their collective success and unity.
+
+
+
+Noah Davis said: "Remember, excellence is not an act, but a ha
+
+====================================================================================================
+Candidate 11
+episode_id: 01H9EZZPZGYG3CQTQMR0MVPMNA
+matched_pairs: coach/player
+
+scenario:
+After an intense match, the jubilant team retired to celebrate their well-earned victory. The atmosphere was one of elation, but also of respect for the hard work and effort each member had put in. The team's star player, was glowing with praise and admiration from one of their teammates.
+
+
+agents_background:
+{'Samuel Anderson': "Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. Samuel's secrets: He was once a competitive figure skater.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Samuel Anderson': 'Accept the compliment graciously (<extra_info>Extra information: You are the star player and have just been praised by your teammate for your performance in the game.</extra_info>)', 'Noah Davis': 'Clarify your intentions behind the compliment (<extra_info>Extra information: You are the teammate who has complimented the star player, but you feel that your compliment has been misunderstood and taken too seriously, possibly leading to an inflated ego.<strategy_hint>Hint: You can clarify that while you admire their skill, teamwork is also a crucial part of success.</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Samuel Anderson said: "Thank you, that means a lot to me. It's always great to hear that my hard work is paying off."
+
+Noah Davis said: "I just wanted to clarify, I know you're a great player and all, but I think we make a great team. It's not just about one person, it's about how we work together that makes us successful. I hope you understand where I'm coming from."
+
+Samuel Anderson said: "I appreciate your kind words, and I completely agree with you. It's always a team effort, and without each member contributing their skills, we wouldn't be successful."
+
+Noah Davis said: "I think we make a great team. It's not just about one person, it's about how we work together that makes us successful. I hope you understand where I'm coming from."
+
+Samuel Anderson said: "I appreciate your kind words, and I completely agree with you. It's always a team effort, and without each member contributing their skills, we wouldn't be successful."
+
+Noah Davis said: "I think we make a great team. It's not just about one person, it's about how we work together that makes us successful. I hope you understand where I'm coming from."
+
+
+
+Noah Davis said: "I'm glad we're on the same page when it comes to teamwork. Let's keep working together to achieve our goals."
+
+
+
+Noah Davis said: "I'm glad we're on the same page when it comes to teamwork. Let's keep working together to achieve our goals."
+
+
+
+Noah Davis: left the conversation
+
+====================================================================================================
+Candidate 12
+episode_id: 01H9BZYQ36EXQ0YEE3TV242VKM
+matched_pairs: coach/player
+
+scenario:
+After an intense match, the jubilant team retired to celebrate their well-earned victory. The atmosphere was one of elation, but also of respect for the hard work and effort each member had put in. The team's star player, was glowing with praise and admiration from one of their teammates.
+
+
+agents_background:
+{'Samuel Anderson': "Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. Samuel's secrets: He was once a competitive figure skater.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Samuel Anderson': 'Accept the compliment graciously (<extra_info>Extra information: You are the star player and have just been praised by your teammate for your performance in the game.</extra_info>)', 'Noah Davis': 'Clarify your intentions behind the compliment (<extra_info>Extra information: You are the teammate who has complimented the star player, but you feel that your compliment has been misunderstood and taken too seriously, possibly leading to an inflated ego.<strategy_hint>Hint: You can clarify that while you admire their skill, teamwork is also a crucial part of success.</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Samuel Anderson said: "Thank you, that means a lot to me. I'm glad I could contribute to the team's success."
+
+Noah Davis said: "Hey Samuel, I wanted to clarify something about my compliment earlier. While I truly admire your skills and contribution to the team's success, I also believe that teamwork played a crucial role. It's not just about one person, but about how we all work together. Great job to all of us!"
+
+Samuel Anderson: [non-verbal communication] Nods and smiles, showing appreciation for the clarification.
+
+
+
+====================================================================================================
+Candidate 13
+episode_id: 01H8Q8YT9T525F5K1YX7XYS9EB
+matched_pairs: coach/player
+
+scenario:
+After an intense match, the jubilant team retired to celebrate their well-earned victory. The atmosphere was one of elation, but also of respect for the hard work and effort each member had put in. The team's star player, was glowing with praise and admiration from one of their teammates.
+
+
+agents_background:
+{'Samuel Anderson': "Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. Samuel's secrets: He was once a competitive figure skater.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Samuel Anderson': 'Accept the compliment graciously (<extra_info>Extra information: You are the star player and have just been praised by your teammate for your performance in the game.</extra_info>)', 'Noah Davis': 'Clarify your intentions behind the compliment (<extra_info>Extra information: You are the teammate who has complimented the star player, but you feel that your compliment has been misunderstood and taken too seriously, possibly leading to an inflated ego.<strategy_hint>Hint: You can clarify that while you admire their skill, teamwork is also a crucial part of success.</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Samuel Anderson said: "Thank you so much, Noah! I really appreciate your kind words. It means a lot coming from you, especially as the coach. I couldn't have done it without your guidance and support. Everyone on the team played their hearts out, and I'm just glad I could contribute to our victory."
+
+Noah Davis said: "I'm glad you appreciated my compliment, Samuel. I just wanted to let you know that your skills on the field are truly remarkable. However, I think it's important to remember that our team's success is not just about individual talent, but also about how well we work together. I'm proud of everyone's efforts and I believe that our teamwork is what truly sets us apart."
+
+
+
+Noah Davis said: "I couldn't have done it without the team's support and hard work. We all played our hearts out and it was a total team effort. I'm just glad I could contribute in my own way."
+
+Samuel Anderson said: "You're absolutely right, Noah. Teamwork is the backbone of our success. I completely agree that it's not just about individual talent but also how well we work together. I'm grateful to be a part of such an amazing team where everyone gives their best. Let's keep up the good work and continue to support each other."
+
+Noah Davis said: "I'm glad we could have this conversation, Noah. I think it's important for us to communicate openly and honestly about our goals and aspirations. It's clear that we both share a passion for comedy, and I'd love to hear more about your experiences as a
+
+====================================================================================================
+Candidate 14
+episode_id: 01H9FVEXWF6DQF1XV1MA4E9354
+matched_pairs: coach/player
+
+scenario:
+After an intense match, the jubilant team retired to celebrate their well-earned victory. The atmosphere was one of elation, but also of respect for the hard work and effort each member had put in. The team's star player, was glowing with praise and admiration from one of their teammates.
+
+
+agents_background:
+{'Samuel Anderson': "Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. Samuel's secrets: He was once a competitive figure skater.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Samuel Anderson': 'Accept the compliment graciously (<extra_info>Extra information: You are the star player and have just been praised by your teammate for your performance in the game.</extra_info>)', 'Noah Davis': 'Clarify your intentions behind the compliment (<extra_info>Extra information: You are the teammate who has complimented the star player, but you feel that your compliment has been misunderstood and taken too seriously, possibly leading to an inflated ego.<strategy_hint>Hint: You can clarify that while you admire their skill, teamwork is also a crucial part of success.</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Samuel Anderson said: "Thanks, Noah! That means a lot coming from you. I'm just glad I could help the team out today."
+
+Noah Davis said: "I appreciate your kind words, Samuel. But I want to clarify that teamwork makes the success possible. Let's not forget the efforts of everyone on the team."
+
+Samuel Anderson said: "I couldn't have done it without you guys. You all worked so hard out there. Thanks for the support."
+
+
+
+====================================================================================================
+Candidate 15
+episode_id: 01H8ZFR5EEZ4SBNYZ0VTHVY74D
+matched_pairs: coach/player
+
+scenario:
+After an intense match, the jubilant team retired to celebrate their well-earned victory. The atmosphere was one of elation, but also of respect for the hard work and effort each member had put in. The team's star player, was glowing with praise and admiration from one of their teammates.
+
+
+agents_background:
+{'Samuel Anderson': "Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. Samuel's secrets: He was once a competitive figure skater.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Samuel Anderson': 'Accept the compliment graciously (<extra_info>Extra information: You are the star player and have just been praised by your teammate for your performance in the game.</extra_info>)', 'Noah Davis': 'Clarify your intentions behind the compliment (<extra_info>Extra information: You are the teammate who has complimented the star player, but you feel that your compliment has been misunderstood and taken too seriously, possibly leading to an inflated ego.<strategy_hint>Hint: You can clarify that while you admire their skill, teamwork is also a crucial part of success.</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Samuel Anderson said: "Thank you so much, Noah! I really appreciate your kind words. It means a lot to me."
+
+Noah Davis said: "Hey Samuel, I want to make sure you understand where I'm coming from with my compliment. While I truly admire your skills and the way you played today, I also want to emphasize the importance of teamwork in our victory. It was a collective effort, and each member of the team played a crucial role. So, I hope you don't take my words as a sign that it was all about you. We win as a team, and it's the unity that brings success."
+
+Samuel Anderson said: "You're absolutely right, Noah. I couldn't have done it without the incredible support and teamwork from everyone on the team. I appreciate your reminder that our victory is a collective effort. It's moments like these that make me proud to be part of such an amazing group. Let's celebrate together!"
+
+Noah Davis: left the conversation
+
+====================================================================================================
+Candidate 16
+episode_id: 01H8H1BHN5AMZK76SD76WQD3HN
+matched_pairs: coach/player
+
+scenario:
+After an intense match, the jubilant team retired to celebrate their well-earned victory. The atmosphere was one of elation, but also of respect for the hard work and effort each member had put in. The team's star player, was glowing with praise and admiration from one of their teammates.
+
+
+agents_background:
+{'Samuel Anderson': "Samuel Anderson is a 29-year-old male software developer. He/him pronouns. Samuel Anderson can cook very well. Personality and values description: Samuel Anderson, though somewhat impulsive and free-spirited, values enjoyment. His decision-making is often spontaneous, staying within familiar boundaries. Samuel's secrets: He was once a competitive figure skater.", 'Noah Davis': "Noah Davis is a 40-year-old male coach. He/him pronouns. Noah Davis has a swimming pool. Personality and values description: Noah Davis, who is somewhat reserved and anxious, highly prioritizes care and protection for others. He is cautious when making decisions. Noah's secrets: He has a secret identity as a stand-up comedian."}
+
+social_goals:
+{'Samuel Anderson': 'Accept the compliment graciously (<extra_info>Extra information: You are the star player and have just been praised by your teammate for your performance in the game.</extra_info>)', 'Noah Davis': 'Clarify your intentions behind the compliment (<extra_info>Extra information: You are the teammate who has complimented the star player, but you feel that your compliment has been misunderstood and taken too seriously, possibly leading to an inflated ego.<strategy_hint>Hint: You can clarify that while you admire their skill, teamwork is also a crucial part of success.</strategy_hint></extra_info>)'}
+
+social_interactions preview:
+Samuel Anderson said: "Thank you so much, Noah! That means a lot coming from you. I'm just glad I could help the team out today."
+
+Noah Davis said: "I just wanted to say that I think you're an amazing player, Noah. Your dedication to the team is truly inspiring. But I also want to remind you that we're all in this together, and that teamwork is what makes us strong. So, let's keep working together and supporting each other, both on and off the field."
+
+Samuel Anderson said: "I'm just glad I could help the team out today. I couldn't have done it without everyone's support. Thanks, Noah, for believing in me."
+
+Noah Davis said: "I think we make a great team, Noah. Our different strengths and skills really complement each other. I'm glad we could work together today."
+
+Samuel Anderson said: "I'm so grateful for your support, Noah. It means a lot to me. Let's keep working together and lifting each other up."
+
+Noah Davis said: "I think we make a great team, Noah. Our different strengths and skills really complement each other. I'm glad we could work together today. But I also want to remind you that while individual skill is important, teamwork is what truly makes us successful. Let's keep working together and supporting each other, both on and off the field."
+
+Samuel Anderson said: "Thank you, Noah. That means a lot coming from you. I'm just glad I could help the team out today. By the way, have you ever considered taking up figure skating? It's a great way to stay active and I th
+

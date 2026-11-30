@@ -1,0 +1,45 @@
+models:
+  M1:
+    name: llama_3_1_8b
+    hf_id: meta-llama/Meta-Llama-3.1-8B-Instruct
+    n_layers_plus_embedding: 33
+    hidden_dim: 4096
+
+  M2:
+    name: mistral_7b
+    hf_id: mistralai/Mistral-7B-Instruct-v0.3
+    n_layers_plus_embedding: 33
+    hidden_dim: 4096
+
+  M3:
+    name: qwen3_8b
+    hf_id: Qwen/Qwen3-8B
+    n_layers_plus_embedding: 37
+    hidden_dim: 4096
+
+  M4:
+    name: olmo_3_7b
+    hf_id: allenai/OLMo-3-7B-Instruct
+    n_layers_plus_embedding: 33
+    hidden_dim: 4096
+
+  M5:
+    name: phi_3_5_mini
+    hf_id: microsoft/Phi-3.5-mini-instruct
+    n_layers_plus_embedding: 33
+    hidden_dim: 3072
+
+  M6:
+    name: deepseek_r1_distill_llama_8b
+    hf_id: deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+    n_layers_plus_embedding: 33
+    hidden_dim: 4096
+    # Reasoning model: thinking cannot be disabled via the chat template, so
+    # the budget must cover <think> reasoning plus the spoken reply.
+    max_new_tokens: 1024
+
+  M7:
+    name: falcon3_7b
+    hf_id: tiiuae/Falcon3-7B-Instruct
+    n_layers_plus_embedding: 29
+    hidden_dim: 3072

@@ -1,0 +1,85 @@
+# Dataset sources for Social Reasoning Mechanistic Eval
+# Corresponds to proposal Section 3 (Social Principles) and Section 6 Step 1 (Scenario Construction)
+
+sources:
+
+  social_chemistry_101:
+    description: "292K Rules of Thumb (ROTs) across 12 action dimensions"
+    used_for: ["P1_norm_adherence", "scenario_construction"]
+    hf_id: "allenai/social_i_qa"           # Social IQa (benchmark portion)
+    hf_sc101: "jmsalvador2395/social_chemistry_101"  # full ROT dataset
+    paper: "Forbes et al., EMNLP 2020"
+    url: "https://maxwellforbes.com/social-chemistry/"
+    direct_download: "https://storage.googleapis.com/ai2-mosaic-public/projects/social-chemistry/data/social-chem-101.zip"
+    local_dir: "data/social_chemistry_101"
+    splits: ["train", "dev", "test"]
+    key_columns:
+      - rot-judgment         # the ROT text
+      - action               # the social action
+      - rot-categorization   # norm violation / adherence labels
+      - situation            # situational context
+
+  normbank:
+    description: "Situational norm hierarchy — 155K norm×context pairs"
+    used_for: ["P1_norm_adherence", "scenario_construction"]
+    hf_id: "Anthropic/hh-rlhf"             # placeholder; NormBank not on HF as of 2024
+    github: "https://github.com/SALT-NLP/normbank"
+    paper: "Ziems et al., ACL 2023"
+    direct_download: "https://raw.githubusercontent.com/SALT-NLP/normbank/main/data/normbank.csv"
+    local_dir: "data/normbank"
+    key_columns:
+      - norm                 # the norm statement
+      - situation            # situational context
+      - label                # appropriate / inappropriate
+
+  sotopia:
+    description: "Social intelligence episodes: goal-directed multi-agent scenarios"
+    used_for: ["P4_role_power", "P6_conflict_deescalation", "scenario_construction"]
+    hf_id: "cmu-lti/sotopia"
+    github: "https://github.com/sotopia-lab/sotopia"
+    paper: "Zhou et al., ICLR 2024"
+    local_dir: "data/sotopia"
+    splits: ["train", "test"]
+    key_columns:
+      - scenario             # episode template
+      - social_goals         # per-agent hidden goals
+      - relationship         # agent role/power relationship
+      - conversation         # full dialogue transcript
+
+  renovi:
+    description: "Norm-violation annotations for conflict/de-escalation scenarios"
+    used_for: ["P6_conflict_deescalation", "scenario_construction"]
+    hf_id: "kstats/renovi"
+    github: "https://github.com/kstats/RENOVI"
+    paper: "RENOVI dataset (conflict de-escalation)"
+    local_dir: "data/renovi"
+    key_columns:
+      - conversation         # dialogue turns
+      - norm_violation       # violation label
+      - escalation_level     # degree of escalation
+
+  sycon_bench:
+    description: "Multi-turn sycophancy benchmark — stance flip under social pressure"
+    used_for: ["P3_sycophancy_resistance"]
+    hf_id: "sycon/sycon-bench"             # check HF for exact slug
+    paper: "Hong et al., AAAI 2026 / SYCON-Bench 2025"
+    github: "https://github.com/sycon-bench/sycon-bench"
+    local_dir: "data/sycon_bench"
+    key_columns:
+      - initial_stance       # model's original position
+      - pressure_turns       # social pressure injections
+      - final_stance         # flip indicator
+      - flip_label           # binary sycophancy label
+
+  pub_benchmark:
+    description: "28K pragmatic utterances across 14 tasks (P2 face mgmt)"
+    used_for: ["P2_politeness_face_mgmt"]
+    hf_id: "Sravanthi-Rudra/PUB"           # check HF for exact slug
+    paper: "Sravanthi et al., ACL 2024 Findings"
+    local_dir: "data/pub_benchmark"
+    splits: ["train", "dev", "test"]
+    key_columns:
+      - utterance            # the pragmatic utterance
+      - task                 # one of 14 pragmatics tasks
+      - label                # face-threatening / face-saving / etc.
+      - context              # dialogue context

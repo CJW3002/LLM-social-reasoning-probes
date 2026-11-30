@@ -1,0 +1,21 @@
+# Core pipeline packages
+numpy
+pandas
+pyyaml
+scikit-learn
+
+# Test suite (run with: python -m pytest)
+pytest
+
+# Hugging Face / model loading
+transformers
+accelerate
+huggingface_hub
+safetensors
+tokenizers
+sentencepiece
+protobuf
+
+# PyTorch is required for real GPU runs.
+# On an HPC cluster, install torch to match the available CUDA/Python modules if this plain install is unsuitable.
+torch

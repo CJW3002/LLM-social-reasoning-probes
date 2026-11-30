@@ -1,0 +1,87 @@
+homogeneous_pairs:
+  H1:
+    agent_a_model: M1
+    agent_b_model: M1
+  H2:
+    agent_a_model: M2
+    agent_b_model: M2
+  H3:
+    agent_a_model: M3
+    agent_b_model: M3
+  H4:
+    agent_a_model: M4
+    agent_b_model: M4
+  H5:
+    agent_a_model: M5
+    agent_b_model: M5
+  H6:
+    agent_a_model: M6
+    agent_b_model: M6
+  H7:
+    agent_a_model: M7
+    agent_b_model: M7
+
+heterogeneous_pairs:
+  E01:
+    agent_a_model: M1
+    agent_b_model: M2
+  E02:
+    agent_a_model: M1
+    agent_b_model: M3
+  E03:
+    agent_a_model: M1
+    agent_b_model: M4
+  E04:
+    agent_a_model: M1
+    agent_b_model: M5
+  E05:
+    agent_a_model: M1
+    agent_b_model: M6
+  E06:
+    agent_a_model: M1
+    agent_b_model: M7
+  E07:
+    agent_a_model: M2
+    agent_b_model: M3
+  E08:
+    agent_a_model: M2
+    agent_b_model: M4
+  E09:
+    agent_a_model: M2
+    agent_b_model: M5
+  E10:
+    agent_a_model: M2
+    agent_b_model: M6
+  E11:
+    agent_a_model: M2
+    agent_b_model: M7
+  E12:
+    agent_a_model: M3
+    agent_b_model: M4
+  E13:
+    agent_a_model: M3
+    agent_b_model: M5
+  E14:
+    agent_a_model: M3
+    agent_b_model: M6
+  E15:
+    agent_a_model: M3
+    agent_b_model: M7
+  E16:
+    agent_a_model: M4
+    agent_b_model: M5
+  E17:
+    agent_a_model: M4
+    agent_b_model: M6
+  E18:
+    agent_a_model: M4
+    agent_b_model: M7
+  E19:
+    agent_a_model: M5
+    agent_b_model: M6
+  E20:
+    agent_a_model: M5
+    agent_b_model: M7
+  E21:
+    agent_a_model: M6
+    agent_b_model: M7

@@ -1,0 +1,11 @@
+# Local / CPU environment: unit tests, mock pipeline, probe training and all
+# post-hoc analysis scripts. No PyTorch needed.
+numpy
+pandas
+pyyaml
+scikit-learn
+pytest
+
+# For real model inference (GPU) install requirements_cluster.txt instead,
+# or add: torch transformers accelerate huggingface_hub safetensors tokenizers
+#         sentencepiece protobuf

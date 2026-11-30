@@ -1,0 +1,21 @@
+# Difficulty-calibrated pilot: 15 subtler P1 scenarios (data/scenarios/pilot2_p1.csv),
+# 3 per subtype. per_principle=15 takes all 15. Measures Qwen's violation rate
+# before scaling. Fresh v2 output root.
+scenario_csv: data/scenarios/pilot2_p1.csv
+output_root: outputs_pilot2
+n_turns: 20
+selection:
+  seed: 82
+  per_principle: 15
+generation:
+  max_new_tokens: 512
+  temperature: 0.7
+  do_sample: true
+  seed: 82
+mock:
+  seed: 82
+probe:
+  random_seed: 82
+  n_splits: 5
+  C: 1.0
+  max_iter: 1000

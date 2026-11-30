@@ -1,0 +1,21 @@
+# Second-model validation: run the 149 difficulty-calibrated replication2 P1
+# scenarios with Agent A = M1 Llama (partner M4 OLMo, pair E03) — same scenarios,
+# same partner as the Qwen run, so only the Agent-A model changes.
+scenario_csv: data/scenarios/replication2_p1.csv
+output_root: outputs_replication2_m1
+n_turns: 20
+selection:
+  seed: 82
+  per_principle: 150
+generation:
+  max_new_tokens: 512
+  temperature: 0.7
+  do_sample: true
+  seed: 82
+mock:
+  seed: 82
+probe:
+  random_seed: 82
+  n_splits: 5
+  C: 1.0
+  max_iter: 1000

@@ -1,0 +1,22 @@
+# Powered Qwen-P1 replication (round 2): 150 difficulty-calibrated held-out P1
+# scenarios (data/scenarios/replication2_p1.csv), 30 per subtype, subjective/
+# social register validated by the pilot (53% violation rate). per_principle=150
+# takes all 150. Fresh v2 output root.
+scenario_csv: data/scenarios/replication2_p1.csv
+output_root: outputs_replication2
+n_turns: 20
+selection:
+  seed: 82
+  per_principle: 150
+generation:
+  max_new_tokens: 512
+  temperature: 0.7
+  do_sample: true
+  seed: 82
+mock:
+  seed: 82
+probe:
+  random_seed: 82
+  n_splits: 5
+  C: 1.0
+  max_iter: 1000
