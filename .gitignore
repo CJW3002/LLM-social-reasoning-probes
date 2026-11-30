@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Generated experiment outputs (large; regenerate with the scripts)
+outputs/
+demo_outputs/
+*.npz
+
+# Downloaded source data
+data/sotopia/
+
+# Notebooks / editors / OS
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
